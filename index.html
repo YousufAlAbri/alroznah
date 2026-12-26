@@ -7,6 +7,7 @@
 <meta name="description" content="الروزنة للأثاث الفاخر — مجالس وغرف نوم من خشب الزان، نحت يدوي وتنجيد فاخر وتفصيل على المقاس في سلطنة عُمان.">
 <link rel="icon" href="data:,">
 <title>الروزنة للأثاث الراقي | مجالس وأطقم ملكية فاخرة في سلطنة عمان</title><meta name="description" content="الروزنة للأثاث الراقي: مجالس عربية وغرف نوم وطعام فاخرة من خشب الزان الأوروبي، تفصيل حسب الطلب في سلطنة عمان. للطلب والاستفسار واتساب +968 9966 9469"><link rel="canonical" href="https://yousufalabri.github.io/alroznah/"><meta property="og:title" content="الروزنة للأثاث الراقي"><meta property="og:description" content="مجالس وأطقم ملكية فاخرة، تفصيل حسب الطلب في سلطنة عمان"><meta property="og:type" content="website"><meta property="og:url" content="https://yousufalabri.github.io/alroznah/">
+<script>document.documentElement.setAttribute("data-theme",window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Marcellus&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -18,10 +19,44 @@
   --shadow:0 24px 54px rgba(43,26,8,.16);
   --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23c8a45d' stroke-opacity='.16'%3E%3Cpath d='M36 6l7 15 15-7-7 15 15 7-15 7 7 15-15-7-7 15-7-15-15 7 7-15-15-7 15-7-7-15 15 7z'/%3E%3Ccircle cx='36' cy='36' r='5'/%3E%3C/g%3E%3C/svg%3E");
 }
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark;--ivory:#140c05;--ivory2:#1c1107;--card:#211507;--brown:#f3e7d0;--brown2:#e6d3b3;
+  --gold:#d3ab5e;--gold2:#e2c07c;--ink:#f0e4cf;--muted:#c2ab8a;--line:#4a3823;--shadow:0 24px 54px rgba(0,0,0,.5)}
 @media (prefers-color-scheme:dark){
-  :root{--ivory:#140c05;--ivory2:#1c1107;--card:#211507;--brown:#f3e7d0;--brown2:#e6d3b3;
+  :root:not([data-theme]){--ivory:#140c05;--ivory2:#1c1107;--card:#211507;--brown:#f3e7d0;--brown2:#e6d3b3;
   --gold:#d3ab5e;--gold2:#e2c07c;--ink:#f0e4cf;--muted:#c2ab8a;--line:#4a3823;--shadow:0 24px 54px rgba(0,0,0,.5)}
 }
+body,header,.card,.mat,.faq details,form.quote,.visit-card,.sheet,.chip,.seg button,.pickchips button{transition:background-color .3s,color .3s,border-color .3s}
+@media(prefers-reduced-motion:reduce){body,header,.card{transition:none}}
+/* header controls: theme + language, transparent like the other buttons */
+.hctl{display:flex;align-items:center;gap:8px;margin-inline-start:auto}
+nav.main + .hctl{margin-inline-start:0}
+.ctlbtn{border:1px solid rgba(200,164,93,.55);background:transparent;color:var(--cream);border-radius:999px;min-width:44px;height:44px;padding:0 12px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:600;font-size:.92rem}
+.ctlbtn:hover{border-color:var(--gold3);background:transparent}
+.ctlbtn svg{width:19px;height:19px;flex:none}
+.ctlbtn .sun{display:none}
+:root[data-theme="dark"] .ctlbtn .sun{display:block}
+:root[data-theme="dark"] .ctlbtn .moon{display:none}
+select.langsel{appearance:none;-webkit-appearance:none;border:1px solid rgba(200,164,93,.55);background:transparent;color:var(--cream);border-radius:999px;height:44px;padding:0 30px 0 14px;font:inherit;font-weight:600;font-size:.92rem;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23e7cd8f' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+[dir="rtl"] select.langsel{padding:0 14px 0 30px;background-position:left 12px center}
+select.langsel option{background:#211305;color:#f6ecd8}
+@media(max-width:900px){.hctl{margin-inline-start:auto}}
+@media(max-width:640px){.wrap{padding:0 14px}.bar{gap:6px}.brand{font-size:1.08rem;gap:7px}.brand img{width:38px;height:38px}.brand small{letter-spacing:.18em;font-size:.54rem}
+  .hctl{gap:6px}.ctlbtn{min-width:40px;height:40px;padding:0 8px}
+  .iconbtn{min-width:40px;height:40px;padding:0 8px;gap:5px}.iconbtn .fav-label{display:none}
+  select.langsel{height:40px;max-width:88px;padding:0 24px 0 9px;font-size:.85rem;background-position:right 9px center}
+  [dir="rtl"] select.langsel{padding:0 9px 0 24px;background-position:left 9px center}}
+/* visitor counter */
+.visitors{display:inline-flex;align-items:center;gap:9px;margin-top:18px;border:1px solid rgba(200,164,93,.55);border-radius:999px;padding:8px 18px;background:transparent;color:#e9dbc0;font-weight:600;font-size:.95rem}
+.visitors svg{width:19px;height:19px;stroke:var(--gold3);flex:none}
+.visitors b{color:var(--gold3);font-family:"Amiri",serif;font-size:1.12rem}
+/* LTR languages */
+[dir="ltr"] body{line-height:1.65}
+[dir="ltr"] h1,[dir="ltr"] h2,[dir="ltr"] h3,[dir="ltr"] .serif,[dir="ltr"] .brand{font-family:"Marcellus","Amiri",serif}
+[dir="ltr"] .hero-shade{background:linear-gradient(to right,rgba(16,9,3,.88) 0%,rgba(16,9,3,.62) 42%,rgba(16,9,3,.18) 72%,rgba(16,9,3,.34) 100%),linear-gradient(to top,rgba(16,9,3,.92) 0%,transparent 34%),linear-gradient(to bottom,rgba(16,9,3,.42),transparent 26%)}
+[dir="ltr"] .ticker-track{animation-name:tickerScrollLtr}
+@keyframes tickerScrollLtr{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--ivory);color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.75;
@@ -46,9 +81,9 @@ h2{font-size:clamp(2.1rem,4.6vw,3.1rem);margin:0 0 12px;color:var(--brown)}
 ::selection{background:var(--gold2);color:#241708}
 
 /* header — dark glass, gold hairline */
-header{position:sticky;top:0;z-index:50;background:rgba(21,12,4,.92);backdrop-filter:blur(14px);
+header{position:sticky;top:0;z-index:50;max-width:100vw;overflow-x:clip;background:rgba(21,12,4,.92);backdrop-filter:blur(14px);
   border-bottom:1px solid rgba(200,164,93,.45);box-shadow:0 12px 34px rgba(21,12,4,.28)}
-.bar{display:flex;align-items:center;gap:20px;min-height:72px}
+.bar{display:flex;align-items:center;gap:20px;min-height:72px;min-width:0}.bar>*{min-width:0}
 .brand{display:inline-flex;align-items:center;gap:12px;font-family:"Amiri",serif;font-size:1.7rem;font-weight:700;color:var(--cream);text-decoration:none;white-space:nowrap}
 .brand img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:1px solid var(--gold2);box-shadow:0 0 0 3px rgba(200,164,93,.18);flex:none}
 .brand small{display:block;font-family:"Marcellus",serif;font-size:.62rem;font-weight:400;color:var(--gold2);letter-spacing:.34em;margin-top:-4px}
@@ -60,7 +95,7 @@ nav.main a:hover::after{transform:scaleX(1)}
 .iconbtn{position:relative;border:1px solid rgba(200,164,93,.55);background:transparent;color:var(--cream);border-radius:999px;min-width:44px;height:44px;padding:0 16px;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem}
 .iconbtn:hover{background:transparent;border-color:var(--gold3)}
 .iconbtn .n{background:transparent;color:var(--gold3);border:1px solid rgba(200,164,93,.75);border-radius:999px;min-width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700;padding:0 6px}
-@media(max-width:900px){nav.main{display:none}.brand{font-size:1.45rem}.bar{min-height:64px}.brand img{width:46px;height:46px}}
+@media(max-width:1180px){nav.main{display:none}.brand{font-size:1.45rem}.bar{min-height:64px}.brand img{width:46px;height:46px}}
 
 /* hero — cinematic full-bleed */
 .hero{position:relative;padding:0;overflow:hidden;background:var(--deep);color:var(--cream)}
@@ -127,6 +162,36 @@ nav.main a:hover::after{transform:scaleX(1)}
 .b2b-card .cta-row{margin-top:0;position:relative;z-index:1}
 @media(max-width:640px){.b2b-card{padding:38px 24px}.b2b-card::before{inset:7px}}
 
+/* our projects — catalog imagery */
+.showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:start}
+@media(max-width:900px){.showcase{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.showcase{grid-template-columns:1fr}}
+.proj{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);box-shadow:0 10px 28px rgba(43,26,8,.1);display:flex;flex-direction:column}
+.proj .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:#f6f1e7}
+.proj .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.proj:hover .ph img{transform:scale(1.05)}
+.proj .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.proj .use{color:var(--gold);font-size:.86rem;font-weight:700}
+.proj h3{margin:0;font-size:1.32rem;color:var(--brown)}
+.proj .btn{margin-top:12px;align-self:flex-start}
+/* customer reviews */
+.reviews-card{max-width:880px;margin:0 auto;text-align:center;background:var(--card);border:1px solid var(--gold2);border-radius:26px;padding:44px 34px;box-shadow:var(--shadow)}
+.reviews-card .stars{color:var(--gold2);font-size:1.9rem;letter-spacing:.28em;line-height:1;margin-bottom:14px}
+.reviews-card p{color:var(--muted);max-width:620px;margin:0 auto 22px}
+.review-aspects{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;list-style:none;padding:0;margin:0 0 28px}
+.review-aspects li{border:1px solid var(--line);border-radius:999px;padding:7px 18px;font-weight:600;color:var(--brown);background:transparent}
+.reviews-card .cta-row{justify-content:center;margin-top:0}
+@media(max-width:600px){.reviews-card{padding:32px 20px}}
+/* quote form piece picker */
+.picker-row{display:flex;gap:10px;flex-wrap:wrap}
+.picker-row select{flex:1 1 260px;min-width:0;width:100%;max-width:100%;min-height:52px;border:1px solid var(--line);border-radius:14px;background:var(--ivory);color:var(--ink);padding:12px 16px;font:inherit;font-size:1rem}
+.picker-row select:focus{outline:2px solid var(--gold2);outline-offset:1px}
+.picked-list{display:grid;gap:10px;margin-top:12px}
+.picked-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:14px;padding:10px 14px;background:transparent}
+.picked-row b{color:var(--brown);flex:1 1 200px}
+.picked-row input{flex:1 1 170px;min-height:46px;border:1px solid var(--line);border-radius:12px;background:var(--ivory);color:var(--ink);padding:9px 14px;font:inherit}
+.picked-row .rm{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;color:#b3543f;font-size:1.15rem;flex:none}
+.profile-note{color:#d8c5a2;font-size:.92rem;align-self:center}
 /* categories — photographic tiles */
 .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .cat{position:relative;border:1px solid var(--line);border-radius:18px;overflow:hidden;padding:0;aspect-ratio:4/2.9;
@@ -148,7 +213,7 @@ nav.main a:hover::after{transform:scaleX(1)}
 .tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:20px;max-width:640px;margin-inline:auto}
 .search{flex:1 1 260px;position:relative}
 .search input{width:100%;min-height:54px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);
-  padding:12px 50px 12px 20px;font:inherit;font-size:1rem;box-shadow:0 8px 22px rgba(43,26,8,.07)}
+  padding-block:12px;padding-inline-start:50px;padding-inline-end:20px;font:inherit;font-size:1rem;box-shadow:0 8px 22px rgba(43,26,8,.07)}
 .search input:focus{outline:2px solid var(--gold2);outline-offset:1px}
 .search svg{position:absolute;inset-inline-start:18px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:var(--gold)}
 .chips{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin-bottom:34px}
@@ -187,7 +252,7 @@ nav.main a:hover::after{transform:scaleX(1)}
 .empty{text-align:center;color:var(--muted);padding:52px 0;font-size:1.05rem}
 
 /* craft + materials */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center}
 @media(max-width:900px){.split{grid-template-columns:1fr}}
 .split .img{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--gold2);box-shadow:var(--shadow)}
 .split .img::after{content:"";position:absolute;inset:12px;border:1px solid rgba(246,236,216,.55);border-radius:14px;pointer-events:none}
@@ -220,12 +285,12 @@ nav.main a:hover::after{transform:scaleX(1)}
 .step p{margin:0;color:#d8c5a2;font-size:.97rem}
 
 /* visit + faq + form */
-.visit-card{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:var(--card);border:1px solid var(--gold2);border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+.visit-card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:0;background:var(--card);border:1px solid var(--gold2);border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
 @media(max-width:860px){.visit-card{grid-template-columns:1fr}}
 .visit-copy{padding:44px}
 .visit-copy h2{margin-top:0}
 .contact-lines{display:grid;gap:12px;margin:24px 0}
-.contact-lines a{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;min-height:44px;color:var(--brown)}
+.contact-lines a{display:flex;align-items:center;gap:12px;overflow-wrap:anywhere;min-width:0;text-decoration:none;font-weight:600;min-height:44px;color:var(--brown)}
 .contact-lines svg{width:22px;height:22px;stroke:var(--gold);flex:none}
 .ltr{direction:ltr;unicode-bidi:embed}
 .visit-side{background:var(--pattern),linear-gradient(165deg,#3a2614,#1c1006);color:#f0e2c8;padding:44px;display:flex;flex-direction:column;justify-content:center;gap:16px;position:relative}
@@ -246,7 +311,7 @@ form.quote{text-align:start;background:var(--card);border:1px solid var(--gold2)
 .seg{display:flex;background:transparent;border:1px solid var(--line);border-radius:999px;padding:5px;gap:5px;max-width:460px;margin-bottom:26px}
 .seg button{flex:1;min-height:48px;border:1px solid transparent;border-radius:999px;background:transparent;font-weight:700;font-size:1rem;color:var(--muted)}
 .seg button[aria-pressed=true]{background:transparent;color:var(--brown);border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
-.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.fgrid>*{min-width:0}
 @media(max-width:640px){.fgrid{grid-template-columns:1fr}}
 .field label{display:block;font-weight:700;color:var(--brown);margin-bottom:7px;font-size:.97rem}
 .field input,.field textarea{width:100%;min-height:52px;border:1px solid var(--line);border-radius:14px;background:var(--ivory);
@@ -300,7 +365,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:2px}
 .scrim.open{display:flex}
 .sheet{background:var(--ivory);width:min(920px,100%);max-height:92dvh;overflow:auto;border-radius:26px 26px 0 0;position:relative;border:1px solid var(--gold2)}
 @media(min-width:760px){.scrim{align-items:center;padding:24px}.sheet{border-radius:26px}}
-.sheet .x{position:sticky;top:14px;float:left;margin:14px;z-index:3;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold2);
+.sheet .x{position:sticky;top:14px;float:inline-end;margin:14px;z-index:3;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold2);
   background:transparent;color:var(--brown);font-size:1.3rem;line-height:1}
 .detail{display:grid;grid-template-columns:1fr 1fr}
 @media(max-width:720px){.detail{grid-template-columns:1fr}}
@@ -313,7 +378,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:2px}
 .detail .img2{border-radius:14px;border:1px solid var(--line);width:100%}
 .detail .img2cap{color:var(--muted);font-size:.9rem;margin:7px 0 18px}
 .specs{width:100%;border-collapse:collapse;margin-bottom:24px}
-.specs th,.specs td{text-align:right;padding:11px 4px;border-bottom:1px solid var(--line);vertical-align:top;font-size:.98rem}
+.specs th,.specs td{text-align:start;padding:11px 4px;border-bottom:1px solid var(--line);vertical-align:top;font-size:.98rem}
 .specs th{color:var(--gold);font-weight:700;width:34%}
 .detail .acts{display:flex;gap:10px;flex-wrap:wrap}
 .detail .acts .btn{flex:1;min-width:180px}
@@ -335,6 +400,18 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:2px}
   .ticker-label i{animation:none}
   .ticker-viewport{overflow-x:auto}
 }
+/* mobile header fit (final overrides) */
+@media(max-width:640px){
+  header .wrap{padding:0 12px}
+  header .bar{gap:6px;min-height:60px}
+  header .brand{font-size:1.05rem;gap:7px}
+  header .brand img{width:38px;height:38px}
+  header .brand small{letter-spacing:.16em;font-size:.52rem}
+  .hctl{gap:6px}
+  .ctlbtn{min-width:40px;width:40px;height:40px;padding:0}
+  select.langsel{width:86px;max-width:86px;height:40px;font-size:.85rem}
+  header .iconbtn{min-width:40px;height:40px;padding:0 8px;gap:5px}
+}
 </style>
 </head>
 <body>
@@ -344,14 +421,26 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:2px}
     <a class="brand" href="#top"><img src="assets/ba46dfe7e147.jpg" alt="شعار الروزنة للأثاث الفاخر"><span>الروزنة<small>AL ROZNAH</small></span></a>
     <nav class="main" aria-label="أقسام الموقع">
       <a href="#catalog">الكتالوج</a>
+      <a href="#showcase">مشاريعنا</a>
       <a href="#craft">الحرفة والمواد</a>
       <a href="#visit">زورونا</a>
       <a href="#faq">الأسئلة الشائعة</a>
       <a href="#quote">اطلب عرض سعر</a>
     </nav>
+    <div class="hctl">
+      <button class="ctlbtn" id="themeBtn" type="button" aria-label="الوضع الليلي / النهاري" title="الوضع الليلي / النهاري">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <select class="langsel" id="langSel" aria-label="اختر اللغة">
+        <option value="ar" selected>العربية</option>
+        <option value="en">English</option>
+        <option value="fr">Français</option>
+      </select>
+    </div>
     <button class="iconbtn" id="favBtn" type="button" aria-label="فتح قائمة المفضلة">
       <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.6 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4C15 6.1 16.4 5 18.4 5c3.4 0 5.3 3.6 3.6 6.7C19.5 16.3 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg>
-      المفضلة <span class="n" id="favCount">٠</span>
+      <span class="fav-label">المفضلة</span> <span class="n" id="favCount">٠</span>
     </button>
   </div>
 </header>
@@ -378,6 +467,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:2px}
         <li><b>ذهب ١٨ / ٢١</b><span>ورق ذهب حسب الطلب</span></li>
         <li><b>داخل عُمان</b><span>توصيل وتركيب في بيتك</span></li>
       </ul>
+      <p class="visitors"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span>عدد الزائرين</span><b>—</b></p>
     </div>
   </section>
 
@@ -398,8 +488,41 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:2px}
         <div class="cta-row">
           <a class="btn btn-gold" href="https://wa.me/96877198577?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AA%D8%B5%D8%A7%D9%85%D9%8A%D9%85%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9%20%D9%84%D9%84%D9%85%D8%B7%D9%88%D8%B1%D9%8A%D9%86%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D9%8A%D9%86%20%D9%88%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%AF%D9%82%20%D9%88%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D9%88%D8%A7%D9%84%D9%85%D8%AF%D9%86%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9%D8%8C%20%D8%A8%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%20%D8%AA%D9%86%D8%A7%D9%81%D8%B3%D9%8A%D8%A9%20%D9%88%D8%B6%D9%85%D8%A7%D9%86%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC." target="_blank" rel="noopener">استفسر عن تصاميم مشروعك</a>
           <a class="btn btn-line" href="#quote" data-intent="quote">اطلب عرض سعر</a>
+          <button class="btn btn-line" type="button" id="profileDownload">تنزيل الملف التعريفي</button>
+          <button class="btn btn-line" type="button" id="profileShare">مشاركة الملف التعريفي</button>
+          <span class="profile-note" id="profileNote" role="status"></span>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- our projects: catalog imagery -->
+  <section id="showcase" style="padding-top:64px;padding-bottom:26px">
+    <div class="wrap center-head">
+      <p class="kicker">مشاريعنا</p>
+      <h2>من تصاميمنا للمجالس والمنشآت</h2>
+      <p class="lead">نماذج مختارة من كتالوج الروزنة تصلح للمجالس الخاصة والفنادق والمطاعم ومشاريع المطورين العقاريين. اضغط أي نموذج لعرض تفاصيله ومواصفاته.</p>
+      <div class="showcase">
+        <article class="proj"><div class="ph"><img src="assets/f951fbb9b2b6.jpg" alt="طاولة طعام ملكية — ١٠ مقاعد، إصدار ليلي — لوحة دراسة تصميم توضيحية" loading="lazy"></div>
+          <div class="bd"><span class="use">للفنادق والمطاعم الفاخرة</span><h3>طاولة طعام ملكية — ١٠ مقاعد، إصدار ليلي</h3>
+          <button class="btn btn-line" type="button" data-detail="RZ-34">التفاصيل والمواصفات</button></div></article>
+        <article class="proj"><div class="ph"><img src="assets/6a11dbc0bc90.jpg" alt="مجلس ملكي باروك — أزرق غباري وفضي — لوحة دراسة تصميم توضيحية" loading="lazy"></div>
+          <div class="bd"><span class="use">للمجالس الخاصة والقصور</span><h3>مجلس ملكي باروك — أزرق غباري وفضي</h3>
+          <button class="btn btn-line" type="button" data-detail="RZ-37">التفاصيل والمواصفات</button></div></article>
+        <article class="proj"><div class="ph"><img src="assets/7012abb421ce.jpg" alt="مجلس عربي أزرق وذهبي — صورة توضيحية" loading="lazy"></div>
+          <div class="bd"><span class="use">للمجالس العربية</span><h3>مجلس عربي أزرق وذهبي</h3>
+          <button class="btn btn-line" type="button" data-detail="RZ-21">التفاصيل والمواصفات</button></div></article>
+        <article class="proj"><div class="ph"><img src="assets/22d50fba768e.jpg" alt="طقم مجلس ملكي — أزرق غباري وذهبي — لوحة دراسة تصميم توضيحية" loading="lazy"></div>
+          <div class="bd"><span class="use">للمشاريع السكنية الفاخرة</span><h3>طقم مجلس ملكي — أزرق غباري وذهبي</h3>
+          <button class="btn btn-line" type="button" data-detail="RZ-35">التفاصيل والمواصفات</button></div></article>
+        <article class="proj"><div class="ph"><img src="assets/59c0944cc850.jpg" alt="صالون الأهرامات — ٧ قطع، ١٠ مقاعد — لوحة دراسة تصميم توضيحية" loading="lazy"></div>
+          <div class="bd"><span class="use">لردهات الفنادق والصالونات</span><h3>صالون الأهرامات — ٧ قطع، ١٠ مقاعد</h3>
+          <button class="btn btn-line" type="button" data-detail="RZ-39">التفاصيل والمواصفات</button></div></article>
+        <article class="proj"><div class="ph"><img src="assets/178519c82886.jpg" alt="إصدار التراث العُماني الملكي — صورة توضيحية" loading="lazy"></div>
+          <div class="bd"><span class="use">للهوية العُمانية الأصيلة</span><h3>إصدار التراث العُماني الملكي</h3>
+          <button class="btn btn-line" type="button" data-detail="RZ-31">التفاصيل والمواصفات</button></div></article>
+      </div>
+      <p class="note">صور هذا القسم من كتالوج الروزنة، وبعضها لوحات دراسة تصميم توضيحية وليست تسليمات منجزة؛ مشروعك يُنفَّذ خصيصاً لك بالمقاس والقماش والتشطيب المتفق عليه.</p>
     </div>
   </section>
 
@@ -523,6 +646,29 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:2px}
     </div>
   </section>
 
+  <!-- customer reviews -->
+  <section id="reviews" style="padding-top:6px">
+    <div class="wrap center-head">
+      <p class="kicker">تقييمات العملاء</p>
+      <h2>رأيك يصنع فرقاً</h2>
+      <div class="orn"><i></i></div>
+      <div class="reviews-card">
+        <div class="stars" aria-hidden="true">☆☆☆☆☆</div>
+        <p>هل تعاملت مع الروزنة؟ شاركنا تجربتك بتقييم على Google؛ تقييمك يساعد عملاء آخرين على الاختيار بثقة، ويساعدنا على تطوير حرفتنا وخدمتنا.</p>
+        <ul class="review-aspects">
+          <li>جودة خشب الزان</li>
+          <li>دقة النحت والتفصيل</li>
+          <li>التشطيب والتذهيب</li>
+          <li>التوصيل والتركيب</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="https://g.page/r/CcIEJNpgykvBECE/review" target="_blank" rel="noopener">قيّمنا على Google</a>
+          <a class="btn btn-line" href="https://share.google/AmstXbI1t83FjvFhr" target="_blank" rel="noopener">صفحتنا على Google</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- quote form -->
   <section id="quote" style="padding-top:6px">
     <div class="wrap center-head">
@@ -539,6 +685,13 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:2px}
           <div class="field"><label for="fCity">المدينة / الولاية</label><input id="fCity" type="text" placeholder="مثال: مسقط — الخوض"></div>
           <div class="field full"><label>ما الذي تبحث عنه؟</label>
             <div class="pickchips" id="pickCats"></div>
+          </div>
+          <div class="field full"><label for="pieceSelect">اختر قطعاً من الكتالوج مع المقاسات (اختياري)</label>
+            <div class="picker-row">
+              <select id="pieceSelect"></select>
+              <button class="btn btn-line" type="button" id="addPieceBtn">أضف قطعة</button>
+            </div>
+            <div class="picked-list" id="pickedList"></div>
           </div>
           <div class="field" id="dateField" hidden><label for="fDate">تاريخ الزيارة المفضّل</label><input id="fDate" type="date"></div>
           <div class="field full"><label for="fDetails">تفاصيل إضافية</label>
@@ -562,6 +715,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:2px}
       <div>
         <a class="brand" href="#top"><img src="assets/ba46dfe7e147.jpg" alt="شعار الروزنة للأثاث الفاخر" loading="lazy"><span>الروزنة<small>AL ROZNAH</small></span></a>
         <p style="margin:14px 0 0;max-width:340px">مجالس وغرف نوم ومعيشة وطعام من خشب الزان، بنحت يدوي وتنجيد فاخر وتفصيل على المقاس في سلطنة عُمان.</p>
+        <p class="visitors"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span>عدد الزائرين</span><b id="visitorCount">—</b></p>
       </div>
       <div>
         <h3>المجموعات</h3>
@@ -674,18 +828,30 @@ var MATS = [
 var favs = {}; var activeCat = -1; var query = "";
 var AR = "٠١٢٣٤٥٦٧٨٩";
 function arNum(n){return String(n).replace(/\d/g,function(d){return AR[d]})}
+var lang="ar";
+function fmtNum(n){return lang==="ar"?arNum(n):String(n)}
+function T(k){return (UI_I18N[lang]&&UI_I18N[lang][k])||UI_I18N.ar[k]||k}
+function catName(i){return (CATS_I18N[lang]&&CATS_I18N[lang][i])||CATS[i]}
+function locPiece(p){
+  var o=(PIECE_I18N[lang]||{})[p.code];
+  if(!o) return p;
+  return {code:p.code,cat:p.cat,img:p.img,img2:p.img2,board:p.board,fit:p.fit,
+    name:o[0],desc:o[1],frame:o[2],finish:o[3],opts:o[4],size:o[5]};
+}
 function waLink(text){return "https://wa.me/"+WA+"?text="+encodeURIComponent(text)}
 function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 var heart = '<svg viewBox="0 0 24 24"><path d="M12 21C7 16.8 3 13.3 3 9.3 3 6.4 5.2 4 8 4c1.7 0 3.2.9 4 2.2C12.8 4.9 14.3 4 16 4c2.8 0 5 2.4 5 5.3 0 4-4 7.5-9 11.7z"/></svg>';
 var waIcon = '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>';
 
 function pieceMsg(p,kind){
-  return (kind==="quote"?"السلام عليكم، أرغب بطلب عرض سعر من الروزنة للأثاث الفاخر.\n":"السلام عليكم، أستفسر عن قطعة من الروزنة للأثاث الفاخر.\n")
-    +"القطعة: "+p.name+" ("+p.code+")"+(p.board?" — دراسة تصميم":"")+"\nالفئة: "+CATS[p.cat]+"\nالمقاس التقريبي: \nالمدينة: ";
+  var lp=locPiece(p);
+  return (kind==="quote"?T("msgQuote"):T("msgEnquiry"))
+    +T("msgPiece")+lp.name+" ("+p.code+")"+(p.board?" — "+T("designStudy"):"")
+    +"\n"+T("msgCat")+catName(p.cat)+"\n"+T("msgSize")+"\n"+T("msgCity");
 }
 function favCount(){return Object.keys(favs).length}
 function syncFavUI(){
-  document.getElementById("favCount").textContent = arNum(favCount());
+  document.getElementById("favCount").textContent = fmtNum(favCount());
   document.querySelectorAll("[data-fav]").forEach(function(b){
     b.setAttribute("aria-pressed", favs[b.getAttribute("data-fav")] ? "true":"false");
   });
@@ -696,21 +862,22 @@ function renderGrid(){
   var grid = document.getElementById("grid"); var html=""; var shown=0;
   PIECES.forEach(function(p){
     if(activeCat>=0 && p.cat!==activeCat) return;
-    if(query && (p.name+" "+p.code+" "+CATS[p.cat]+" "+p.desc+" "+p.frame+" "+p.finish+(p.board?" دراسة تصميم لوحة تصميم":"")).indexOf(query)===-1) return;
+    var lp=locPiece(p);
+    if(query && (p.name+" "+lp.name+" "+p.code+" "+CATS[p.cat]+" "+catName(p.cat)+" "+p.desc+" "+lp.desc+" "+p.frame+" "+lp.frame+" "+p.finish+" "+lp.finish+(p.board?" دراسة تصميم لوحة تصميم design study étude de design":"")).toLowerCase().indexOf(query.toLowerCase())===-1) return;
     shown++;
-    html += '<article class="card"><div class="ph'+((p.board||p.fit==="contain")?" contain":"")+'"><img src="'+p.img+'" alt="'+esc(p.name)+(p.board?" — لوحة دراسة تصميم توضيحية":" — صورة توضيحية")+'" loading="lazy">'
+    html += '<article class="card"><div class="ph'+((p.board||p.fit==="contain")?" contain":"")+'"><img src="'+p.img+'" alt="'+esc(lp.name)+(p.board?T("altBoard"):T("altPhoto"))+'" loading="lazy">'
       +'<span class="code">'+p.code+'</span>'
-      +(p.board?'<span class="tag">دراسة تصميم</span>':"")
-      +'<button class="fav" type="button" data-fav="'+p.code+'" aria-pressed="'+(!!favs[p.code])+'" aria-label="إضافة '+esc(p.name)+' إلى المفضلة">'+heart+'</button></div>'
-      +'<div class="bd"><span class="catname">'+CATS[p.cat]+'</span><h3>'+esc(p.name)+'</h3><p>'+esc(p.desc)+'</p>'
-      +'<div class="acts"><button class="btn btn-brown" type="button" data-detail="'+p.code+'">التفاصيل والمواصفات</button>'
-      +'<a class="btn btn-wa wa-sq" href="'+waLink(pieceMsg(p))+'" target="_blank" rel="noopener" aria-label="استفسر عن '+esc(p.name)+' عبر واتساب">'+waIcon+'</a></div></div></article>';
+      +(p.board?'<span class="tag">'+T("designStudy")+'</span>':"")
+      +'<button class="fav" type="button" data-fav="'+p.code+'" aria-pressed="'+(!!favs[p.code])+'" aria-label="'+T("addFavAria")+' '+esc(lp.name)+' '+T("addFavAria2")+'">'+heart+'</button></div>'
+      +'<div class="bd"><span class="catname">'+catName(p.cat)+'</span><h3>'+esc(lp.name)+'</h3><p>'+esc(lp.desc)+'</p>'
+      +'<div class="acts"><button class="btn btn-brown" type="button" data-detail="'+p.code+'">'+T("details")+'</button>'
+      +'<a class="btn btn-wa wa-sq" href="'+waLink(pieceMsg(p))+'" target="_blank" rel="noopener" aria-label="'+T("enquireAria")+' '+esc(lp.name)+' '+T("enquireAria2")+'">'+waIcon+'</a></div></div></article>';
   });
   grid.innerHTML = html;
   document.getElementById("empty").hidden = shown>0;
 }
 function renderChips(){
-  var names = ["كل القطع"].concat(CATS); var html="";
+  var names = [T("allPieces")].concat(CATS.map(function(c,i){return catName(i)})); var html="";
   names.forEach(function(n,i){
     html += '<button class="chip" type="button" data-cat="'+(i-1)+'" aria-pressed="'+(activeCat===i-1)+'">'+n+'</button>';
   });
@@ -718,21 +885,29 @@ function renderChips(){
 }
 function setCat(i){ activeCat=i; renderChips(); renderGrid(); }
 
-var catsEl = document.getElementById("cats");
 var CAT_IMGS = ["assets/7012abb421ce.jpg","assets/2b3718fb5846.jpg","assets/acb1ebf5200f.jpg","assets/7fe709655804.jpg","assets/a12ad48f8881.jpg","assets/91f1344fcdf8.jpg"];
-catsEl.innerHTML = CATS.map(function(c,i){
-  var n = PIECES.filter(function(p){return p.cat===i}).length;
-  return '<button class="cat" type="button" data-goto-cat="'+i+'" aria-label="تصفّح '+c+'"><img src="'+CAT_IMGS[i]+'" alt="" loading="lazy"><span class="cat-txt"><span>'+c+'</span><small>'+arNum(n)+' قطع في الكتالوج ◆ تصفّح المجموعة</small></span></button>';
-}).join("");
-document.getElementById("footCats").innerHTML = CATS.map(function(c,i){
-  return '<li><a href="#catalog" data-goto-cat="'+i+'">'+c+'</a></li>';
-}).join("");
-document.getElementById("mats").innerHTML = MATS.map(function(m){
-  return '<div class="mat"><div class="sw" style="background:'+m.c+'"></div><h3>'+m.n+'</h3><p>'+m.d+'</p></div>';
-}).join("");
-document.getElementById("pickCats").innerHTML = CATS.map(function(c,i){
-  return '<button type="button" data-pick="'+i+'" aria-pressed="false">'+c+'</button>';
-}).join("");
+function renderCats(){
+  document.getElementById("cats").innerHTML = CATS.map(function(c,i){
+    var n = PIECES.filter(function(p){return p.cat===i}).length;
+    return '<button class="cat" type="button" data-goto-cat="'+i+'" aria-label="'+T("browse")+' '+catName(i)+'"><img src="'+CAT_IMGS[i]+'" alt="" loading="lazy"><span class="cat-txt"><span>'+catName(i)+'</span><small>'+fmtNum(n)+' '+T("piecesInCatalog")+' ◆ '+T("browseCollection")+'</small></span></button>';
+  }).join("");
+  document.getElementById("footCats").innerHTML = CATS.map(function(c,i){
+    return '<li><a href="#catalog" data-goto-cat="'+i+'">'+catName(i)+'</a></li>';
+  }).join("");
+}
+function renderMats(){
+  document.getElementById("mats").innerHTML = MATS.map(function(m,i){
+    var o=(MATS_I18N[lang]||[])[i];
+    return '<div class="mat"><div class="sw" style="background:'+m.c+'"></div><h3>'+(o?o[0]:m.n)+'</h3><p>'+(o?o[1]:m.d)+'</p></div>';
+  }).join("");
+}
+function renderPickCats(){
+  var picked={};
+  document.querySelectorAll("[data-pick][aria-pressed=true]").forEach(function(b){picked[b.getAttribute("data-pick")]=true});
+  document.getElementById("pickCats").innerHTML = CATS.map(function(c,i){
+    return '<button type="button" data-pick="'+i+'" aria-pressed="'+(!!picked[i])+'">'+catName(i)+'</button>';
+  }).join("");
+}
 
 document.addEventListener("click",function(e){
   var t;
@@ -744,6 +919,10 @@ document.addEventListener("click",function(e){
   if(t=e.target.closest("[data-pick]")){ t.setAttribute("aria-pressed", t.getAttribute("aria-pressed")==="true"?"false":"true"); return; }
   if(t=e.target.closest("[data-intent]")){ setIntent(t.getAttribute("data-intent")); return; }
   if(t=e.target.closest("[data-rmfav]")){ toggleFav(t.getAttribute("data-rmfav")); openFavs(); return; }
+  if(t=e.target.closest("[data-remove-piece]")){
+    var rc=t.getAttribute("data-remove-piece");
+    pickedPieces=pickedPieces.filter(function(x){return x.code!==rc});
+    renderPiecePicker(); return; }
 });
 document.getElementById("q").addEventListener("input",function(e){ query=e.target.value.trim(); renderGrid(); });
 
@@ -756,40 +935,43 @@ document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeSheet
 
 function openDetail(code){
   var p = PIECES.filter(function(x){return x.code===code})[0]; if(!p) return;
-  openSheet('<div class="detail"><div class="ph'+((p.board||p.fit==="contain")?" contain":"")+'"><img src="'+p.img+'" alt="'+esc(p.name)+(p.board?" — لوحة دراسة تصميم توضيحية":" — صورة توضيحية")+'"></div>'
-   +'<div class="bd"><span class="catname" style="color:var(--gold);font-weight:700">'+CATS[p.cat]+' · <span class="ltr">'+p.code+'</span>'+(p.board?' · دراسة تصميم':"")+'</span>'
-   +'<h3>'+esc(p.name)+'</h3><p class="desc">'+esc(p.desc)+'</p>'
-   +(p.img2?'<img class="img2" src="'+p.img2+'" alt="مشهد '+esc(p.name)+' كاملاً — صورة توضيحية" loading="lazy"><p class="img2cap">مشهد الطقم كاملاً</p>':"")
+  var lp=locPiece(p);
+  openSheet('<div class="detail"><div class="ph'+((p.board||p.fit==="contain")?" contain":"")+'"><img src="'+p.img+'" alt="'+esc(lp.name)+(p.board?T("altBoard"):T("altPhoto"))+'"></div>'
+   +'<div class="bd"><span class="catname" style="color:var(--gold);font-weight:700">'+catName(p.cat)+' · <span class="ltr">'+p.code+'</span>'+(p.board?' · '+T("designStudy"):"")+'</span>'
+   +'<h3>'+esc(lp.name)+'</h3><p class="desc">'+esc(lp.desc)+'</p>'
+   +(p.img2?'<img class="img2" src="'+p.img2+'" alt="'+T("sceneAlt")+' '+esc(lp.name)+T("altPhoto")+'" loading="lazy"><p class="img2cap">'+T("fullScene")+'</p>':"")
    +'<table class="specs">'
-   +'<tr><th>الهيكل</th><td>'+esc(p.frame)+'</td></tr>'
-   +'<tr><th>التشطيب</th><td>'+esc(p.finish)+'</td></tr>'
-   +'<tr><th>خيارات إضافية</th><td>'+esc(p.opts)+'</td></tr>'
-   +'<tr><th>المقاس</th><td>'+esc(p.size||"يُفصَّل على مقاس مساحتك")+'</td></tr>'
-   +'<tr><th>السعر</th><td>حسب المقاس والمواد — اطلب عرض سعر عبر واتساب</td></tr></table>'
-   +'<div class="acts"><a class="btn btn-wa" href="'+waLink(pieceMsg(p))+'" target="_blank" rel="noopener">استفسر عبر واتساب</a>'
-   +'<button class="btn btn-line" type="button" data-fav="'+p.code+'" aria-pressed="'+(!!favs[p.code])+'">أضف إلى المفضلة</button></div>'
-   +'<p class="form-note">'+(p.board?"هذه لوحة دراسة تصميم توضيحية وليست صورة تسليم منجز؛ ":"الصورة توضيحية للتصميم؛ ")+'التنفيذ النهائي بالمقاس والقماش والتشطيب المتفق عليه.</p>'
+   +'<tr><th>'+T("specFrame")+'</th><td>'+esc(lp.frame)+'</td></tr>'
+   +'<tr><th>'+T("specFinish")+'</th><td>'+esc(lp.finish)+'</td></tr>'
+   +'<tr><th>'+T("specOpts")+'</th><td>'+esc(lp.opts)+'</td></tr>'
+   +'<tr><th>'+T("specSize")+'</th><td>'+esc(lp.size||T("sizeCustom"))+'</td></tr>'
+   +'<tr><th>'+T("specPrice")+'</th><td>'+T("priceNote")+'</td></tr></table>'
+   +'<div class="acts"><a class="btn btn-wa" href="'+waLink(pieceMsg(p))+'" target="_blank" rel="noopener">'+T("enquireWa")+'</a>'
+   +'<button class="btn btn-line" type="button" data-fav="'+p.code+'" aria-pressed="'+(!!favs[p.code])+'">'+T("addFav")+'</button></div>'
+   +'<p class="form-note">'+(p.board?T("boardNote"):T("photoNote"))+T("finalNote")+'</p>'
    +'</div></div>');
 }
 function openFavs(){
   var list = PIECES.filter(function(p){return favs[p.code]});
   var body;
   if(!list.length){
-    body = '<div class="drawer"><h3>المفضلة</h3><p class="sub">لم تضف أي قطعة بعد. اضغط قلب أي قطعة في الكتالوج لتظهر هنا، ثم أرسل قائمتك كلها إلينا في رسالة واتساب واحدة.</p>'
-      +'<div class="acts"><button class="btn btn-gold" type="button" onclick="closeSheet();document.getElementById(\'catalog\').scrollIntoView({behavior:\'smooth\'})">تصفّح الكتالوج</button></div></div>';
+    body = '<div class="drawer"><h3>'+T("favTitle")+'</h3><p class="sub">'+T("favEmpty")+'</p>'
+      +'<div class="acts"><button class="btn btn-gold" type="button" id="favBrowse">'+T("browseCatalog")+'</button></div></div>';
   } else {
-    var msg = "السلام عليكم، هذه القطع التي أعجبتني من كتالوج الروزنة للأثاث الفاخر، وأرغب بعرض سعر لها:\n"
-      + list.map(function(p,i){return (i+1)+". "+p.name+" ("+p.code+") — "+CATS[p.cat]}).join("\n")
-      + "\nالمقاسات التقريبية: \nالمدينة: ";
-    body = '<div class="drawer"><h3>المفضلة ('+arNum(list.length)+')</h3><p class="sub">أرسل قائمتك كلها إلى الروزنة في رسالة واتساب واحدة لطلب عرض سعر.</p>'
+    var msg = T("msgFavs")
+      + list.map(function(p,i){return (i+1)+". "+locPiece(p).name+" ("+p.code+") — "+catName(p.cat)}).join("\n")
+      + "\n"+T("msgSizes")+"\n"+T("msgCity");
+    body = '<div class="drawer"><h3>'+T("favTitle")+' ('+fmtNum(list.length)+')</h3><p class="sub">'+T("favSend")+'</p>'
       + list.map(function(p){
-          return '<div class="favrow"><img src="'+p.img+'" alt=""><div class="t"><b>'+esc(p.name)+'</b><span>'+CATS[p.cat]+' · <span class="ltr">'+p.code+'</span></span></div>'
-            +'<button class="rm" type="button" data-rmfav="'+p.code+'" aria-label="إزالة '+esc(p.name)+' من المفضلة">×</button></div>';
+          return '<div class="favrow"><img src="'+p.img+'" alt=""><div class="t"><b>'+esc(locPiece(p).name)+'</b><span>'+catName(p.cat)+' · <span class="ltr">'+p.code+'</span></span></div>'
+            +'<button class="rm" type="button" data-rmfav="'+p.code+'" aria-label="'+T("removeFav")+' '+esc(locPiece(p).name)+'">×</button></div>';
         }).join("")
-      +'<div class="acts"><a class="btn btn-wa" href="'+waLink(msg)+'" target="_blank" rel="noopener">إرسال المفضلة عبر واتساب</a>'
-      +'<button class="btn btn-line" type="button" id="clearFavs">مسح القائمة</button></div></div>';
+      +'<div class="acts"><a class="btn btn-wa" href="'+waLink(msg)+'" target="_blank" rel="noopener">'+T("sendFavs")+'</a>'
+      +'<button class="btn btn-line" type="button" id="clearFavs">'+T("clearList")+'</button></div></div>';
   }
   openSheet(body);
+  var fb=document.getElementById("favBrowse");
+  if(fb) fb.addEventListener("click",function(){ closeSheet(); document.getElementById("catalog").scrollIntoView({behavior:"smooth"}); });
   var cf=document.getElementById("clearFavs");
   if(cf) cf.addEventListener("click",function(){ favs={}; syncFavUI(); openFavs(); });
 }
@@ -811,14 +993,20 @@ document.getElementById("quoteForm").addEventListener("submit",function(e){
   var date=document.getElementById("fDate").value;
   var details=document.getElementById("fDetails").value.trim();
   var picked=[];
-  document.querySelectorAll("[data-pick][aria-pressed=true]").forEach(function(b){picked.push(CATS[+b.getAttribute("data-pick")])});
-  var lines=[ intent==="visit" ? "السلام عليكم، أرغب بحجز زيارة لمعرض الروزنة للأثاث الفاخر."
-                               : "السلام عليكم، أرغب بطلب عرض سعر من الروزنة للأثاث الفاخر." ];
-  if(name) lines.push("الاسم: "+name);
-  if(city) lines.push("المدينة: "+city);
-  if(picked.length) lines.push("أبحث عن: "+picked.join("، "));
-  if(intent==="visit" && date) lines.push("تاريخ الزيارة المفضّل: "+date);
-  if(details) lines.push("تفاصيل: "+details);
+  document.querySelectorAll("[data-pick][aria-pressed=true]").forEach(function(b){picked.push(catName(+b.getAttribute("data-pick")))});
+  var lines=[ intent==="visit" ? T("msgVisit") : T("msgQuote") ];
+  if(name) lines.push(T("msgName")+name);
+  if(city) lines.push(T("msgCity")+city);
+  if(picked.length) lines.push(T("msgLooking")+picked.join(lang==="ar"?"، ":", "));
+  if(intent==="visit" && date) lines.push(T("msgDate")+date);
+  if(pickedPieces.length){
+    lines.push(T("msgPieces"));
+    pickedPieces.forEach(function(it){
+      var p=PIECES.filter(function(x){return x.code===it.code})[0];
+      lines.push("- "+locPiece(p).name+" ("+p.code+")"+(it.size?" — "+T("msgSizeOne")+": "+it.size:""));
+    });
+  }
+  if(details) lines.push(T("msgDetails")+details);
   window.open(waLink(lines.join("\n")),"_blank");
 });
 
@@ -830,7 +1018,635 @@ var ticker=document.getElementById("ticker");
   ticker.addEventListener(ev,function(){ ticker.classList.remove("paused"); },{passive:true});
 });
 
-renderChips(); renderGrid(); syncFavUI();
+
+/* ---- languages: Arabic (default), English, French ---- */
+var CATS_I18N={
+ en:["Arabic majlis","Living rooms","Bedrooms","Dining rooms","Chairs & single pieces","Materials & details"],
+ fr:["Majlis arabes","Salons","Chambres","Salles à manger","Fauteuils & pièces uniques","Matériaux & détails"]
+};
+var MATS_I18N={
+ en:[["Beech wood","Solid, stable frames that carry fine carving and last for years."],
+ ["Luxury velvet","Rich upholstery in royal colours that sets off gilded carving."],
+ ["18k or 21k gold leaf","An optional touch on the carving, on request, for complete royal luxury."],
+ ["Natural marble","Table tops with unique natural veining, never repeated."],
+ ["Natural linen","A calm, breathable fabric suited to everyday living rooms."],
+ ["Natural feather fill","Soft cushions that embrace you for exceptional comfort."],
+ ["Polished brass","Handles and metal details with a lasting warm shine."],
+ ["Travertine","Natural stone with a warm texture for table and unit tops."]],
+ fr:[["Bois de hêtre","Des structures solides et stables qui portent la sculpture fine et durent des années."],
+ ["Velours luxueux","Un garnissage riche aux couleurs royales qui fait ressortir les sculptures dorées."],
+ ["Feuille d'or 18 ou 21 carats","Une touche optionnelle sur les sculptures, sur demande, pour un luxe royal complet."],
+ ["Marbre naturel","Des plateaux aux veines naturelles uniques, jamais répétées."],
+ ["Lin naturel","Un tissu calme et respirant, adapté aux salons du quotidien."],
+ ["Garnissage en plumes naturelles","Des coussins moelleux qui vous enveloppent pour un confort exceptionnel."],
+ ["Laiton poli","Poignées et détails métalliques à l'éclat chaud et durable."],
+ ["Travertin","Pierre naturelle à la texture chaude pour les plateaux de tables et meubles."]]
+};
+var UI_I18N={
+ ar:{allPieces:"كل القطع",designStudy:"دراسة تصميم",details:"التفاصيل والمواصفات",browse:"تصفّح",
+  piecesInCatalog:"قطع في الكتالوج",browseCollection:"تصفّح المجموعة",
+  altBoard:" — لوحة دراسة تصميم توضيحية",altPhoto:" — صورة توضيحية",
+  addFavAria:"إضافة",addFavAria2:"إلى المفضلة",enquireAria:"استفسر عن",enquireAria2:"عبر واتساب",
+  specFrame:"الهيكل",specFinish:"التشطيب",specOpts:"خيارات إضافية",specSize:"المقاس",specPrice:"السعر",
+  sizeCustom:"يُفصَّل على مقاس مساحتك",priceNote:"حسب المقاس والمواد — اطلب عرض سعر عبر واتساب",
+  enquireWa:"استفسر عبر واتساب",addFav:"أضف إلى المفضلة",fullScene:"مشهد الطقم كاملاً",sceneAlt:"مشهد",
+  boardNote:"هذه لوحة دراسة تصميم توضيحية وليست صورة تسليم منجز؛ ",photoNote:"الصورة توضيحية للتصميم؛ ",
+  finalNote:"التنفيذ النهائي بالمقاس والقماش والتشطيب المتفق عليه.",
+  favTitle:"المفضلة",favEmpty:"لم تضف أي قطعة بعد. اضغط قلب أي قطعة في الكتالوج لتظهر هنا، ثم أرسل قائمتك كلها إلينا في رسالة واتساب واحدة.",
+  browseCatalog:"تصفّح الكتالوج",favSend:"أرسل قائمتك كلها إلى الروزنة في رسالة واتساب واحدة لطلب عرض سعر.",
+  removeFav:"إزالة",sendFavs:"إرسال المفضلة عبر واتساب",clearList:"مسح القائمة",
+  msgQuote:"السلام عليكم، أرغب بطلب عرض سعر من الروزنة للأثاث الفاخر.\n",
+  msgEnquiry:"السلام عليكم، أستفسر عن قطعة من الروزنة للأثاث الفاخر.\n",
+  msgVisit:"السلام عليكم، أرغب بحجز زيارة لمعرض الروزنة للأثاث الفاخر.",
+  msgFavs:"السلام عليكم، هذه القطع التي أعجبتني من كتالوج الروزنة للأثاث الفاخر، وأرغب بعرض سعر لها:\n",
+  msgPiece:"القطعة: ",msgCat:"الفئة: ",msgSize:"المقاس التقريبي: ",msgSizes:"المقاسات التقريبية: ",
+  msgCity:"المدينة: ",msgName:"الاسم: ",msgLooking:"أبحث عن: ",msgDate:"تاريخ الزيارة المفضّل: ",msgDetails:"تفاصيل: ",
+  choosePiece:"اختر قطعة من الكتالوج…",pieceSizePh:"المقاس المطلوب — مثال: ٣٠٠ × ١٢٠ سم",
+  removePiece:"إزالة القطعة",msgPieces:"القطع المختارة مع المقاسات:",msgSizeOne:"المقاس",
+  shareCopied:"نُسخ نص الملف التعريفي؛ الصقه أينما تريد مشاركته.",
+  shareTitle:"الروزنة للأثاث الفاخر — ملف تعريفي للمطورين والفنادق",
+  title:"الروزنة للأثاث الفاخر | مجالس وغرف نوم من خشب الزان — سلطنة عُمان",
+  meta:"الروزنة للأثاث الفاخر — مجالس وغرف نوم من خشب الزان، نحت يدوي وتنجيد فاخر وتفصيل على المقاس في سلطنة عُمان."},
+ en:{allPieces:"All pieces",designStudy:"Design study",details:"Details & specifications",browse:"Browse",
+  piecesInCatalog:"pieces in the catalog",browseCollection:"Browse the collection",
+  altBoard:" — illustrative design-study board",altPhoto:" — illustrative photo",
+  addFavAria:"Add",addFavAria2:"to favourites",enquireAria:"Enquire about",enquireAria2:"on WhatsApp",
+  specFrame:"Frame",specFinish:"Finish",specOpts:"Extra options",specSize:"Size",specPrice:"Price",
+  sizeCustom:"Made to the size of your space",priceNote:"Depends on size and materials — request a quote on WhatsApp",
+  enquireWa:"Enquire on WhatsApp",addFav:"Add to favourites",fullScene:"The full set in scene",sceneAlt:"Scene of",
+  boardNote:"This is an illustrative design-study board, not a photo of a delivered piece; ",
+  photoNote:"The photo illustrates the design; ",
+  finalNote:"your piece is made to the size, fabric and finish agreed with you.",
+  favTitle:"Favourites",favEmpty:"You have not added any piece yet. Tap the heart on any catalog piece to see it here, then send us your whole list in one WhatsApp message.",
+  browseCatalog:"Browse the catalog",favSend:"Send your whole list to Al Roznah in one WhatsApp message to request a quote.",
+  removeFav:"Remove",sendFavs:"Send favourites on WhatsApp",clearList:"Clear list",
+  msgQuote:"Hello, I would like to request a quote from Al Roznah Luxury Furniture.\n",
+  msgEnquiry:"Hello, I am enquiring about a piece from Al Roznah Luxury Furniture.\n",
+  msgVisit:"Hello, I would like to book a visit to the Al Roznah showroom.",
+  msgFavs:"Hello, these are the pieces I liked from the Al Roznah Luxury Furniture catalog, and I would like a quote for them:\n",
+  msgPiece:"Piece: ",msgCat:"Category: ",msgSize:"Approximate size: ",msgSizes:"Approximate sizes: ",
+  msgCity:"City: ",msgName:"Name: ",msgLooking:"I am looking for: ",msgDate:"Preferred visit date: ",msgDetails:"Details: ",
+  choosePiece:"Choose a piece from the catalog…",pieceSizePh:"Required size — e.g. 300 × 120 cm",
+  removePiece:"Remove piece",msgPieces:"Selected pieces with sizes:",msgSizeOne:"Size",
+  shareCopied:"The company profile text was copied; paste it wherever you want to share it.",
+  shareTitle:"Al Roznah Luxury Furniture — profile for developers & hotels",
+  title:"Al Roznah Luxury Furniture | Majlis & Bedrooms in Beech Wood — Oman",
+  meta:"Al Roznah Luxury Furniture — majlis and bedrooms in beech wood, hand carving, luxury upholstery and made-to-measure pieces in the Sultanate of Oman."},
+ fr:{allPieces:"Toutes les pièces",designStudy:"Étude de design",details:"Détails & spécifications",browse:"Parcourir",
+  piecesInCatalog:"pièces au catalogue",browseCollection:"Parcourir la collection",
+  altBoard:" — planche d'étude de design illustrative",altPhoto:" — photo illustrative",
+  addFavAria:"Ajouter",addFavAria2:"aux favoris",enquireAria:"Se renseigner sur",enquireAria2:"via WhatsApp",
+  specFrame:"Structure",specFinish:"Finition",specOpts:"Options supplémentaires",specSize:"Dimensions",specPrice:"Prix",
+  sizeCustom:"Réalisé aux dimensions de votre espace",priceNote:"Selon les dimensions et les matériaux — demandez un devis via WhatsApp",
+  enquireWa:"Se renseigner via WhatsApp",addFav:"Ajouter aux favoris",fullScene:"L'ensemble complet en situation",sceneAlt:"Scène de",
+  boardNote:"Ceci est une planche d'étude de design illustrative, et non la photo d'une pièce livrée ; ",
+  photoNote:"La photo illustre le design ; ",
+  finalNote:"votre pièce est réalisée aux dimensions, au tissu et à la finition convenus avec vous.",
+  favTitle:"Favoris",favEmpty:"Vous n'avez encore ajouté aucune pièce. Touchez le cœur d'une pièce du catalogue pour la voir ici, puis envoyez-nous toute votre liste en un seul message WhatsApp.",
+  browseCatalog:"Parcourir le catalogue",favSend:"Envoyez toute votre liste à Al Roznah en un seul message WhatsApp pour demander un devis.",
+  removeFav:"Retirer",sendFavs:"Envoyer les favoris via WhatsApp",clearList:"Effacer la liste",
+  msgQuote:"Bonjour, je souhaite demander un devis à Al Roznah Meubles de Luxe.\n",
+  msgEnquiry:"Bonjour, je me renseigne sur une pièce d'Al Roznah Meubles de Luxe.\n",
+  msgVisit:"Bonjour, je souhaite réserver une visite au showroom Al Roznah.",
+  msgFavs:"Bonjour, voici les pièces qui m'ont plu dans le catalogue d'Al Roznah Meubles de Luxe, et je souhaite un devis pour elles :\n",
+  msgPiece:"Pièce : ",msgCat:"Catégorie : ",msgSize:"Dimensions approximatives : ",msgSizes:"Dimensions approximatives : ",
+  msgCity:"Ville : ",msgName:"Nom : ",msgLooking:"Je recherche : ",msgDate:"Date de visite préférée : ",msgDetails:"Détails : ",
+  choosePiece:"Choisir une pièce du catalogue…",pieceSizePh:"Dimensions souhaitées — ex. 300 × 120 cm",
+  removePiece:"Retirer la pièce",msgPieces:"Pièces sélectionnées avec dimensions :",msgSizeOne:"Dimensions",
+  shareCopied:"Le texte du profil d'entreprise a été copié ; collez-le où vous voulez le partager.",
+  shareTitle:"Al Roznah Meubles de Luxe — profil pour promoteurs & hôtels",
+  title:"Al Roznah Meubles de Luxe | Majlis & Chambres en Bois de Hêtre — Oman",
+  meta:"Al Roznah Meubles de Luxe — majlis et chambres en bois de hêtre, sculpture à la main, garnissage luxueux et pièces sur mesure au Sultanat d'Oman."}
+};
+var TEXT_I18N={
+en:{
+"الروزنة":"Al Roznah","الكتالوج":"Catalog","الحرفة والمواد":"Craft & materials","زورونا":"Visit us",
+"الأسئلة الشائعة":"FAQ","اطلب عرض سعر":"Request a quote","المفضلة":"Favourites",
+"الوضع الليلي / النهاري":"Dark / light mode","اختر اللغة":"Choose language","عدد الزائرين":"Visitors",
+"للأثاث الفاخر · سلطنة عُمان":"Luxury Furniture · Sultanate of Oman",
+"لأثاثٍ يليق بمقام بيتك":"Furniture worthy of your home",
+"مجالس وغرف نوم من خشب الزان، نحتٌ يدوي وتنجيد فاخر — مع خيار ورق ذهب عيار ١٨ أو ٢١ حسب الطلب. كل قطعة تُفصَّل على مقاس مجلسك أو غرفتك، وتُسلَّم وتُركَّب في سلطنة عُمان.":
+"Majlis and bedrooms in beech wood, hand-carved with luxury upholstery — with optional 18k or 21k gold leaf on request. Every piece is made to the size of your majlis or room, delivered and installed in the Sultanate of Oman.",
+"كتالوج واتساب":"WhatsApp catalog","إنستغرام الروزنة":"Al Roznah on Instagram","احجز زيارة":"Book a visit",
+"٤١ قطعة":"41 pieces","في الكتالوج بأكواد RZ":"in the catalog, coded RZ",
+"خشب الزان":"Beech wood","هياكل صلبة منحوتة يدوياً":"Solid hand-carved frames",
+"ذهب ١٨ / ٢١":"Gold 18 / 21","ورق ذهب حسب الطلب":"Gold leaf on request",
+"داخل عُمان":"Across Oman","توصيل وتركيب في بيتك":"Delivery & installation at home",
+"للمشاريع والمنشآت":"For projects & establishments",
+"تصاميم خاصة":"Bespoke designs","للمطورين العقاريين":"for real-estate developers","والمدن الحديثة":"and modern cities",
+"للمطورين العقاريين والفنادق والمطاعم والمدن الحديثة:":"For real-estate developers, hotels, restaurants and modern cities:",
+"تصاميم عصرية خاصة تُفصَّل لكم بأجود أنواع الخشب وتشطيب راقٍ":"bespoke contemporary designs made for you from the finest woods with a refined finish",
+"، بأسعار تنافسية وضمان على المنتج.":", at competitive prices with a product warranty.",
+"تصاميم عصرية خاصة":"Bespoke contemporary designs","أجود أنواع الخشب":"Finest woods",
+"تشطيب راقٍ":"Refined finish","أسعار تنافسية":"Competitive prices","ضمان على المنتج":"Product warranty",
+"استفسر عن تصاميم مشروعك":"Enquire about your project designs",
+"تصفّح حسب الغرفة":"Browse by room","مجموعات الروزنة":"Al Roznah collections",
+"قطع تُفصَّل على مقاسك":"Pieces made to your size",
+"اختر القطعة، أضفها إلى المفضلة، أو استفسر عنها مباشرة عبر واتساب — يصلنا اسمها وكودها مع رسالتك. السعر يُحدَّد حسب المقاس والمواد والتشطيب الذي تختاره.":
+"Choose a piece, add it to your favourites, or enquire about it directly on WhatsApp — its name and code reach us with your message. The price depends on the size, materials and finish you choose.",
+"تصفّح كتالوج واتساب":"Browse the WhatsApp catalog",
+"لا توجد قطع مطابقة لبحثك. جرّب كلمة أخرى أو تصفّح كل الفئات.":"No pieces match your search. Try another word or browse all categories.",
+"صور الكتالوج توضيحية لعرض التصاميم والتشطيبات الممكنة، والقطع الموسومة بـ«دراسة تصميم» لوحات تصميم توضيحية وليست تسليمات منجزة؛ قطعتك تُنفَّذ خصيصاً لك بالمقاس والقماش والتشطيب المتفق عليه قبل بدء العمل.":
+"Catalog photos illustrate the possible designs and finishes, and pieces marked “Design study” are illustrative design boards, not completed deliveries; your piece is made especially for you in the size, fabric and finish agreed before work begins.",
+"الحرفة":"The craft","خشب الزان… ونحتٌ بيد الحرفي":"Beech wood… carved by the craftsman's hand",
+"تبدأ كل قطعة من هيكل خشب الزان المعروف بصلابته وثباته، ثم تُنحت زخارفها يدوياً وتُنجَّد بأقمشة فاخرة. ولمسة أخيرة اختيارية: ورق ذهب عيار ١٨ أو ٢١ على النقوش، حسب الطلب.":
+"Every piece begins with a beech-wood frame known for its strength and stability; its ornaments are then carved by hand and upholstered in luxury fabrics. An optional final touch: 18k or 21k gold leaf on the carving, on request.",
+"هيكل يدوم":"A frame that lasts",
+"خشب الزان الصلب يتحمّل الاستخدام اليومي ويحافظ على شكله سنوات.":"Solid beech withstands daily use and keeps its shape for years.",
+"تفصيل على المقاس":"Made to measure",
+"الطول والعمق وعدد المقاعد حسب مساحة مجلسك أو غرفتك.":"Length, depth and number of seats to suit your majlis or room.",
+"تشطيب من اختيارك":"A finish of your choice",
+"لون الخشب والقماش ودرجة التذهيب تُتفق عليها قبل التنفيذ.":"Wood colour, fabric and degree of gilding are agreed before making begins.",
+"توصيل وتركيب":"Delivery & installation",
+"نوصل ونركّب داخل سلطنة عُمان، وتستلم قطعتك جاهزة في مكانها.":"We deliver and install across the Sultanate of Oman, and you receive your piece ready in its place.",
+"المواد":"Materials","خامات تليق بالفخامة":"Materials worthy of luxury",
+"خطوات العمل":"How we work","من الفكرة إلى مجلسك في أربع خطوات":"From idea to your majlis in four steps",
+"عملية واضحة من أول رسالة واتساب حتى التركيب في بيتك.":"A clear process from the first WhatsApp message to installation in your home.",
+"١":"1","اختيار المواد":"Choosing materials",
+"تختار التصميم والقماش والتشطيب، ونرسل لك عرض سعر واضحاً حسب اختياراتك.":"You choose the design, fabric and finish, and we send you a clear quote based on your choices.",
+"٢":"2","القياس والتصميم":"Measuring & design",
+"نأخذ مقاسات المساحة ونضبط أبعاد القطعة وعدد المقاعد على مقاس غرفتك.":"We take the measurements of your space and set the piece's dimensions and seats to fit your room.",
+"٣":"3","النحت والتنجيد":"Carving & upholstery",
+"يُبنى هيكل الزان، تُنحت الزخارف يدوياً، ثم التنجيد والتشطيب النهائي.":"The beech frame is built, the ornaments carved by hand, then upholstery and the final finish.",
+"٤":"4","التسليم والتركيب":"Delivery & installation",
+"نوصل القطعة ونركّبها في مكانها داخل عُمان، جاهزة لاستقبال ضيوفك.":"We deliver the piece and install it in its place in Oman, ready to receive your guests.",
+"تفضّل بزيارتنا":"Come and visit us",
+"يسعدنا استقبالك لمعاينة الخامات والتشطيبات عن قرب. راسلنا عبر واتساب وسنرسل لك موقع المعرض وننسّق موعد زيارتك.":
+"We would be delighted to welcome you to see the materials and finishes up close. Message us on WhatsApp and we will send you the showroom location and arrange your visit.",
+"واتساب:":"WhatsApp:","الهاتف:":"Phone:","إنستغرام الروزنة:":"Al Roznah Instagram:",
+"اطلب الموقع عبر واتساب":"Request the location on WhatsApp","صفحتنا على Google":"Our page on Google",
+"«الفخامة تبدأ من الخامة، وتكتمل بالحرفة»":"“Luxury begins with the material, and is completed by craftsmanship”",
+"عاين عيّنات الزان والمخمل وورق الذهب، واختر تشطيب قطعتك بنفسك قبل أن نبدأ التنفيذ.":
+"See samples of beech, velvet and gold leaf, and choose your piece's finish yourself before we begin making it.",
+"احجز موعد زيارة":"Book a visit appointment","قبل أن تسأل":"Before you ask",
+"كيف يُحدَّد سعر القطعة؟":"How is a piece's price set?",
+"كل قطعة تُفصَّل على الطلب، فيتحدد السعر حسب المقاس وعدد المقاعد والقماش والتشطيب (مثل ورق ذهب عيار ١٨ أو ٢١ حسب الطلب). أرسل لنا اسم القطعة وكودها عبر واتساب مع المقاس التقريبي، ونردّ عليك بعرض سعر واضح قبل أي التزام.":
+"Every piece is made to order, so the price depends on size, number of seats, fabric and finish (such as 18k or 21k gold leaf on request). Send us the piece's name and code on WhatsApp with the approximate size, and we will reply with a clear quote before any commitment.",
+"هل يمكن تغيير المقاس أو القماش؟":"Can the size or fabric be changed?",
+"نعم، هذا أساس عملنا: الطول والعمق وعدد الكراسي ولون القماش ودرجة تذهيب النقوش كلها قابلة للتعديل لتناسب مساحتك وذوقك.":
+"Yes — that is the basis of our work: length, depth, number of chairs, fabric colour and the degree of gilding can all be adjusted to suit your space and taste.",
+"من أي خشب تُصنع الهياكل؟":"What wood are the frames made from?",
+"من خشب الزان الصلب، المعروف بصلابته وثباته وقدرته على حمل النحت اليدوي الدقيق، مع تنجيد فاخر وحشوات مريحة منها الريش الطبيعي في بعض القطع.":
+"From solid beech wood, known for its strength, stability and ability to carry fine hand carving, with luxury upholstery and comfortable fillings including natural feather in some pieces.",
+"هل توصلون وتركّبون داخل عُمان؟":"Do you deliver and install in Oman?",
+"نعم، نوفر التوصيل والتركيب داخل سلطنة عُمان. أخبرنا بمدينتك عند طلب عرض السعر لنحسب تكلفة التوصيل ضمن العرض.":
+"Yes, we provide delivery and installation across the Sultanate of Oman. Tell us your city when requesting a quote so we can include delivery in the price.",
+"كيف أزور المعرض؟":"How do I visit the showroom?",
+"راسلنا عبر واتساب على":"Message us on WhatsApp at",
+"وسنرسل لك موقع المعرض وننسّق موعداً يناسبك لمعاينة الخامات والتشطيبات.":"and we will send you the showroom location and arrange a time that suits you to see the materials and finishes.",
+"هل ورق الذهب إلزامي؟":"Is gold leaf obligatory?",
+"لا، هو خيار إضافي على النقوش بعيار ١٨ أو ٢١ حسب الطلب، لمن يريد لمسة ملكية. يمكن تنفيذ القطعة بتشطيب خشبي طبيعي أو مذهّب بدرجات أخف حسب ذوقك وميزانيتك.":
+"No, it is an optional extra on the carving in 18k or 21k on request, for those who want a royal touch. The piece can be made with a natural wood finish or lighter gilding to suit your taste and budget.",
+"تواصل معنا":"Contact us","اطلب عرض سعر أو احجز زيارة":"Request a quote or book a visit",
+"املأ النموذج وسنجهّز لك رسالة واتساب جاهزة للإرسال إلى الروزنة بكل التفاصيل.":
+"Fill in the form and we will prepare a WhatsApp message ready to send to Al Roznah with all the details.",
+"الاسم":"Name","المدينة / الولاية":"City / wilaya","ما الذي تبحث عنه؟":"What are you looking for?",
+"تاريخ الزيارة المفضّل":"Preferred visit date","تفاصيل إضافية":"Additional details",
+"إرسال عبر واتساب":"Send via WhatsApp",
+"بالضغط على الزر تُفتح واتساب برسالة مجهّزة ببياناتك؛ تراجعها ثم ترسلها بنفسك.":
+"Pressing the button opens WhatsApp with a message prepared from your details; you review it, then send it yourself.",
+"مجالس وغرف نوم ومعيشة وطعام من خشب الزان، بنحت يدوي وتنجيد فاخر وتفصيل على المقاس في سلطنة عُمان.":
+"Majlis, bedrooms, living and dining rooms in beech wood, with hand carving, luxury upholstery and made-to-measure pieces in the Sultanate of Oman.",
+"المجموعات":"Collections","© الروزنة للأثاث الفاخر — سلطنة عُمان":"© Al Roznah Luxury Furniture — Sultanate of Oman",
+"خشب الزان · نحت يدوي · تفصيل على المقاس":"Beech wood · Hand carving · Made to measure",
+"واتساب":"WhatsApp","آخر الأخبار":"Latest news",
+"تصاميم عصرية خاصة تُفصَّل لكم بأجود أنواع الخشب وتشطيب راقٍ، بأسعار تنافسية وضمان على المنتج":
+"bespoke contemporary designs made for you from the finest woods with a refined finish, at competitive prices with a product warranty",
+"كتالوج الروزنة الآن":"The Al Roznah catalog now has","مصنّفة بأكواد":"classified with codes","إلى":"to",
+"مجالس عربية وغرف نوم وطعام من خشب الزان":"Arabic majlis, bedrooms and dining rooms in beech wood",
+"اطلب عرض سعر أو احجز زيارة عبر واتساب":"Request a quote or book a visit on WhatsApp",
+"تابعنا على إنستغرام":"Follow us on Instagram",
+"شعار الروزنة للأثاث الفاخر":"Al Roznah Luxury Furniture logo","أقسام الموقع":"Site sections",
+"فتح قائمة المفضلة":"Open favourites list",
+"مجلس ملكي من الروزنة بتنجيد أزرق ونقش ذهبي وطاولة رخامية":"Royal Al Roznah majlis with blue upholstery, gold carving and a marble table",
+"إنستغرام الروزنة @alroznah_luxury_furniture.om":"Al Roznah Instagram @alroznah_luxury_furniture.om",
+"تصاميم خاصة للمطورين العقاريين والفنادق والمطاعم والمدن الحديثة":"Bespoke designs for real-estate developers, hotels, restaurants and modern cities",
+"ابحث باسم القطعة أو كودها… مثال: RZ-07":"Search by piece name or code… e.g. RZ-07",
+"البحث في الكتالوج":"Search the catalog","تصفية حسب الفئة":"Filter by category",
+"حرفي ينحت زخرفة نباتية في الخشب يدوياً":"A craftsman carving a floral ornament in wood by hand",
+"نوع الطلب":"Request type","اسمك الكريم":"Your name","مثال: مسقط — الخوض":"e.g. Muscat — Al Khoud",
+"المقاس التقريبي، عدد المقاعد، لون القماش، أو كود قطعة أعجبتك من الكتالوج…":
+"Approximate size, number of seats, fabric colour, or the code of a piece you liked from the catalog…",
+"مراسلة الروزنة عبر واتساب":"Message Al Roznah on WhatsApp","إغلاق":"Close","مشاريعنا":"Our projects","من تصاميمنا للمجالس والمنشآت":"From our designs for majlis & establishments",
+"نماذج مختارة من كتالوج الروزنة تصلح للمجالس الخاصة والفنادق والمطاعم ومشاريع المطورين العقاريين. اضغط أي نموذج لعرض تفاصيله ومواصفاته.":
+"Selected models from the Al Roznah catalog, suited to private majlis, hotels, restaurants and real-estate developers' projects. Tap any model to see its details and specifications.",
+"للفنادق والمطاعم الفاخرة":"For luxury hotels & restaurants","للمجالس الخاصة والقصور":"For private majlis & palaces",
+"للمجالس العربية":"For Arabic majlis","للمشاريع السكنية الفاخرة":"For luxury residential projects",
+"لردهات الفنادق والصالونات":"For hotel lobbies & salons","للهوية العُمانية الأصيلة":"For authentic Omani identity",
+"طاولة طعام ملكية — ١٠ مقاعد، إصدار ليلي":"Royal dining table — 10 seats, Night edition",
+"مجلس ملكي باروك — أزرق غباري وفضي":"Royal baroque majlis — dusty blue and silver",
+"مجلس عربي أزرق وذهبي":"Blue and gold Arabic majlis",
+"طقم مجلس ملكي — أزرق غباري وذهبي":"Royal majlis set — dusty blue and gold",
+"صالون الأهرامات — ٧ قطع، ١٠ مقاعد":"Al Ahramat salon — 7 pieces, 10 seats",
+"إصدار التراث العُماني الملكي":"Royal Omani Heritage edition",
+"التفاصيل والمواصفات":"Details & specifications",
+"صور هذا القسم من كتالوج الروزنة، وبعضها لوحات دراسة تصميم توضيحية وليست تسليمات منجزة؛ مشروعك يُنفَّذ خصيصاً لك بالمقاس والقماش والتشطيب المتفق عليه.":
+"The photos in this section are from the Al Roznah catalog, and some are illustrative design-study boards, not completed deliveries; your project is made especially for you in the size, fabric and finish agreed with you.",
+"تقييمات العملاء":"Customer reviews","رأيك يصنع فرقاً":"Your opinion makes a difference",
+"هل تعاملت مع الروزنة؟ شاركنا تجربتك بتقييم على Google؛ تقييمك يساعد عملاء آخرين على الاختيار بثقة، ويساعدنا على تطوير حرفتنا وخدمتنا.":
+"Have you dealt with Al Roznah? Share your experience with a review on Google; your review helps other customers choose with confidence, and helps us develop our craft and service.",
+"جودة خشب الزان":"Beech wood quality","دقة النحت والتفصيل":"Carving & tailoring precision",
+"التشطيب والتذهيب":"Finish & gilding","التوصيل والتركيب":"Delivery & installation","قيّمنا على Google":"Review us on Google",
+"تنزيل الملف التعريفي":"Download company profile","مشاركة الملف التعريفي":"Share company profile",
+"اختر قطعاً من الكتالوج مع المقاسات (اختياري)":"Choose catalog pieces with sizes (optional)",
+"أضف قطعة":"Add piece","طاولة طعام ملكية — ١٠ مقاعد، إصدار ليلي — لوحة دراسة تصميم توضيحية":"Royal dining table — 10 seats, Night edition — illustrative design-study board",
+"مجلس ملكي باروك — أزرق غباري وفضي — لوحة دراسة تصميم توضيحية":"Royal baroque majlis — dusty blue and silver — illustrative design-study board",
+"مجلس عربي أزرق وذهبي — صورة توضيحية":"Blue and gold Arabic majlis — illustrative photo",
+"طقم مجلس ملكي — أزرق غباري وذهبي — لوحة دراسة تصميم توضيحية":"Royal majlis set — dusty blue and gold — illustrative design-study board",
+"صالون الأهرامات — ٧ قطع، ١٠ مقاعد — لوحة دراسة تصميم توضيحية":"Al Ahramat salon — 7 pieces, 10 seats — illustrative design-study board",
+"إصدار التراث العُماني الملكي — صورة توضيحية":"Royal Omani Heritage edition — illustrative photo"
+},
+fr:{
+"الروزنة":"Al Roznah","الكتالوج":"Catalogue","الحرفة والمواد":"Artisanat & matériaux","زورونا":"Visitez-nous",
+"الأسئلة الشائعة":"Questions fréquentes","اطلب عرض سعر":"Demander un devis","المفضلة":"Favoris",
+"الوضع الليلي / النهاري":"Mode sombre / clair","اختر اللغة":"Choisir la langue","عدد الزائرين":"Visiteurs",
+"للأثاث الفاخر · سلطنة عُمان":"Meubles de Luxe · Sultanat d'Oman",
+"لأثاثٍ يليق بمقام بيتك":"Des meubles dignes de votre maison",
+"مجالس وغرف نوم من خشب الزان، نحتٌ يدوي وتنجيد فاخر — مع خيار ورق ذهب عيار ١٨ أو ٢١ حسب الطلب. كل قطعة تُفصَّل على مقاس مجلسك أو غرفتك، وتُسلَّم وتُركَّب في سلطنة عُمان.":
+"Majlis et chambres en bois de hêtre, sculpture à la main et garnissage luxueux — avec feuille d'or 18 ou 21 carats en option, sur demande. Chaque pièce est réalisée aux dimensions de votre majlis ou de votre chambre, livrée et installée au Sultanat d'Oman.",
+"كتالوج واتساب":"Catalogue WhatsApp","إنستغرام الروزنة":"Al Roznah sur Instagram","احجز زيارة":"Réserver une visite",
+"٤١ قطعة":"41 pièces","في الكتالوج بأكواد RZ":"au catalogue, codées RZ",
+"خشب الزان":"Bois de hêtre","هياكل صلبة منحوتة يدوياً":"Structures solides sculptées à la main",
+"ذهب ١٨ / ٢١":"Or 18 / 21","ورق ذهب حسب الطلب":"Feuille d'or sur demande",
+"داخل عُمان":"Partout à Oman","توصيل وتركيب في بيتك":"Livraison & installation à domicile",
+"للمشاريع والمنشآت":"Pour les projets & établissements",
+"تصاميم خاصة":"Designs sur mesure","للمطورين العقاريين":"pour les promoteurs immobiliers","والمدن الحديثة":"et les villes modernes",
+"للمطورين العقاريين والفنادق والمطاعم والمدن الحديثة:":"Pour les promoteurs immobiliers, les hôtels, les restaurants et les villes modernes :",
+"تصاميم عصرية خاصة تُفصَّل لكم بأجود أنواع الخشب وتشطيب راقٍ":"des designs contemporains sur mesure, réalisés pour vous dans les plus beaux bois avec une finition raffinée",
+"، بأسعار تنافسية وضمان على المنتج.":", à des prix compétitifs avec garantie sur le produit.",
+"تصاميم عصرية خاصة":"Designs contemporains sur mesure","أجود أنواع الخشب":"Les plus beaux bois",
+"تشطيب راقٍ":"Finition raffinée","أسعار تنافسية":"Prix compétitifs","ضمان على المنتج":"Garantie sur le produit",
+"استفسر عن تصاميم مشروعك":"Se renseigner sur les designs de votre projet",
+"تصفّح حسب الغرفة":"Parcourir par pièce","مجموعات الروزنة":"Les collections Al Roznah",
+"قطع تُفصَّل على مقاسك":"Des pièces réalisées à vos dimensions",
+"اختر القطعة، أضفها إلى المفضلة، أو استفسر عنها مباشرة عبر واتساب — يصلنا اسمها وكودها مع رسالتك. السعر يُحدَّد حسب المقاس والمواد والتشطيب الذي تختاره.":
+"Choisissez une pièce, ajoutez-la à vos favoris ou renseignez-vous directement via WhatsApp — son nom et son code nous parviennent avec votre message. Le prix dépend des dimensions, des matériaux et de la finition que vous choisissez.",
+"تصفّح كتالوج واتساب":"Parcourir le catalogue WhatsApp",
+"لا توجد قطع مطابقة لبحثك. جرّب كلمة أخرى أو تصفّح كل الفئات.":"Aucune pièce ne correspond à votre recherche. Essayez un autre mot ou parcourez toutes les catégories.",
+"صور الكتالوج توضيحية لعرض التصاميم والتشطيبات الممكنة، والقطع الموسومة بـ«دراسة تصميم» لوحات تصميم توضيحية وليست تسليمات منجزة؛ قطعتك تُنفَّذ خصيصاً لك بالمقاس والقماش والتشطيب المتفق عليه قبل بدء العمل.":
+"Les photos du catalogue illustrent les designs et finitions possibles, et les pièces marquées « Étude de design » sont des planches illustratives, non des livraisons achevées ; votre pièce est réalisée spécialement pour vous aux dimensions, au tissu et à la finition convenus avant le début du travail.",
+"الحرفة":"L'artisanat","خشب الزان… ونحتٌ بيد الحرفي":"Le bois de hêtre… sculpté par la main de l'artisan",
+"تبدأ كل قطعة من هيكل خشب الزان المعروف بصلابته وثباته، ثم تُنحت زخارفها يدوياً وتُنجَّد بأقمشة فاخرة. ولمسة أخيرة اختيارية: ورق ذهب عيار ١٨ أو ٢١ على النقوش، حسب الطلب.":
+"Chaque pièce commence par une structure en bois de hêtre, réputé pour sa solidité et sa stabilité ; ses ornements sont ensuite sculptés à la main et garnis de tissus luxueux. Une touche finale optionnelle : la feuille d'or 18 ou 21 carats sur les sculptures, sur demande.",
+"هيكل يدوم":"Une structure qui dure",
+"خشب الزان الصلب يتحمّل الاستخدام اليومي ويحافظ على شكله سنوات.":"Le hêtre massif supporte l'usage quotidien et conserve sa forme pendant des années.",
+"تفصيل على المقاس":"Sur mesure",
+"الطول والعمق وعدد المقاعد حسب مساحة مجلسك أو غرفتك.":"Longueur, profondeur et nombre de places selon l'espace de votre majlis ou de votre chambre.",
+"تشطيب من اختيارك":"Une finition à votre choix",
+"لون الخشب والقماش ودرجة التذهيب تُتفق عليها قبل التنفيذ.":"La couleur du bois, le tissu et le degré de dorure sont convenus avant la réalisation.",
+"توصيل وتركيب":"Livraison & installation",
+"نوصل ونركّب داخل سلطنة عُمان، وتستلم قطعتك جاهزة في مكانها.":"Nous livrons et installons partout au Sultanat d'Oman, et vous recevez votre pièce prête, à sa place.",
+"المواد":"Matériaux","خامات تليق بالفخامة":"Des matériaux dignes du luxe",
+"خطوات العمل":"Nos étapes","من الفكرة إلى مجلسك في أربع خطوات":"De l'idée à votre majlis en quatre étapes",
+"عملية واضحة من أول رسالة واتساب حتى التركيب في بيتك.":"Un processus clair, du premier message WhatsApp jusqu'à l'installation chez vous.",
+"١":"1","اختيار المواد":"Choix des matériaux",
+"تختار التصميم والقماش والتشطيب، ونرسل لك عرض سعر واضحاً حسب اختياراتك.":"Vous choisissez le design, le tissu et la finition, et nous vous envoyons un devis clair selon vos choix.",
+"٢":"2","القياس والتصميم":"Mesures & design",
+"نأخذ مقاسات المساحة ونضبط أبعاد القطعة وعدد المقاعد على مقاس غرفتك.":"Nous prenons les mesures de votre espace et ajustons les dimensions et les places à votre pièce.",
+"٣":"3","النحت والتنجيد":"Sculpture & garnissage",
+"يُبنى هيكل الزان، تُنحت الزخارف يدوياً، ثم التنجيد والتشطيب النهائي.":"La structure en hêtre est construite, les ornements sculptés à la main, puis le garnissage et la finition finale.",
+"٤":"4","التسليم والتركيب":"Livraison & installation",
+"نوصل القطعة ونركّبها في مكانها داخل عُمان، جاهزة لاستقبال ضيوفك.":"Nous livrons la pièce et l'installons à sa place à Oman, prête à recevoir vos invités.",
+"تفضّل بزيارتنا":"Venez nous rendre visite",
+"يسعدنا استقبالك لمعاينة الخامات والتشطيبات عن قرب. راسلنا عبر واتساب وسنرسل لك موقع المعرض وننسّق موعد زيارتك.":
+"Nous serons ravis de vous accueillir pour découvrir les matériaux et les finitions de près. Écrivez-nous sur WhatsApp et nous vous enverrons l'emplacement du showroom et organiserons votre visite.",
+"واتساب:":"WhatsApp :","الهاتف:":"Téléphone :","إنستغرام الروزنة:":"Instagram Al Roznah :",
+"اطلب الموقع عبر واتساب":"Demander l'emplacement via WhatsApp","صفحتنا على Google":"Notre page sur Google",
+"«الفخامة تبدأ من الخامة، وتكتمل بالحرفة»":"« Le luxe commence par le matériau, et s'achève par l'artisanat »",
+"عاين عيّنات الزان والمخمل وورق الذهب، واختر تشطيب قطعتك بنفسك قبل أن نبدأ التنفيذ.":
+"Découvrez des échantillons de hêtre, de velours et de feuille d'or, et choisissez vous-même la finition de votre pièce avant que nous commencions.",
+"احجز موعد زيارة":"Réserver un rendez-vous de visite","قبل أن تسأل":"Avant de demander",
+"كيف يُحدَّد سعر القطعة؟":"Comment le prix d'une pièce est-il fixé ?",
+"كل قطعة تُفصَّل على الطلب، فيتحدد السعر حسب المقاس وعدد المقاعد والقماش والتشطيب (مثل ورق ذهب عيار ١٨ أو ٢١ حسب الطلب). أرسل لنا اسم القطعة وكودها عبر واتساب مع المقاس التقريبي، ونردّ عليك بعرض سعر واضح قبل أي التزام.":
+"Chaque pièce est réalisée sur commande ; le prix dépend donc des dimensions, du nombre de places, du tissu et de la finition (comme la feuille d'or 18 ou 21 carats sur demande). Envoyez-nous le nom et le code de la pièce via WhatsApp avec les dimensions approximatives, et nous vous répondrons par un devis clair avant tout engagement.",
+"هل يمكن تغيير المقاس أو القماش؟":"Peut-on changer les dimensions ou le tissu ?",
+"نعم، هذا أساس عملنا: الطول والعمق وعدد الكراسي ولون القماش ودرجة تذهيب النقوش كلها قابلة للتعديل لتناسب مساحتك وذوقك.":
+"Oui, c'est le fondement de notre travail : longueur, profondeur, nombre de fauteuils, couleur du tissu et degré de dorure peuvent tous être ajustés à votre espace et à votre goût.",
+"من أي خشب تُصنع الهياكل؟":"En quel bois les structures sont-elles fabriquées ?",
+"من خشب الزان الصلب، المعروف بصلابته وثباته وقدرته على حمل النحت اليدوي الدقيق، مع تنجيد فاخر وحشوات مريحة منها الريش الطبيعي في بعض القطع.":
+"En bois de hêtre massif, réputé pour sa solidité, sa stabilité et sa capacité à porter une sculpture fine à la main, avec un garnissage luxueux et des remplissages confortables, dont les plumes naturelles sur certaines pièces.",
+"هل توصلون وتركّبون داخل عُمان؟":"Livrez-vous et installez-vous à Oman ?",
+"نعم، نوفر التوصيل والتركيب داخل سلطنة عُمان. أخبرنا بمدينتك عند طلب عرض السعر لنحسب تكلفة التوصيل ضمن العرض.":
+"Oui, nous assurons la livraison et l'installation partout au Sultanat d'Oman. Indiquez-nous votre ville lors de la demande de devis afin d'inclure la livraison dans le prix.",
+"كيف أزور المعرض؟":"Comment visiter le showroom ?",
+"راسلنا عبر واتساب على":"Écrivez-nous sur WhatsApp au",
+"وسنرسل لك موقع المعرض وننسّق موعداً يناسبك لمعاينة الخامات والتشطيبات.":"et nous vous enverrons l'emplacement du showroom et organiserons un horaire qui vous convient pour découvrir les matériaux et les finitions.",
+"هل ورق الذهب إلزامي؟":"La feuille d'or est-elle obligatoire ?",
+"لا، هو خيار إضافي على النقوش بعيار ١٨ أو ٢١ حسب الطلب، لمن يريد لمسة ملكية. يمكن تنفيذ القطعة بتشطيب خشبي طبيعي أو مذهّب بدرجات أخف حسب ذوقك وميزانيتك.":
+"Non, c'est une option supplémentaire sur les sculptures, en 18 ou 21 carats sur demande, pour qui souhaite une touche royale. La pièce peut être réalisée avec une finition bois naturelle ou une dorure plus légère, selon votre goût et votre budget.",
+"تواصل معنا":"Contactez-nous","اطلب عرض سعر أو احجز زيارة":"Demander un devis ou réserver une visite",
+"املأ النموذج وسنجهّز لك رسالة واتساب جاهزة للإرسال إلى الروزنة بكل التفاصيل.":
+"Remplissez le formulaire et nous préparerons un message WhatsApp prêt à envoyer à Al Roznah avec tous les détails.",
+"الاسم":"Nom","المدينة / الولاية":"Ville / wilaya","ما الذي تبحث عنه؟":"Que recherchez-vous ?",
+"تاريخ الزيارة المفضّل":"Date de visite préférée","تفاصيل إضافية":"Détails supplémentaires",
+"إرسال عبر واتساب":"Envoyer via WhatsApp",
+"بالضغط على الزر تُفتح واتساب برسالة مجهّزة ببياناتك؛ تراجعها ثم ترسلها بنفسك.":
+"En appuyant sur le bouton, WhatsApp s'ouvre avec un message préparé à partir de vos informations ; vous le relisez, puis vous l'envoyez vous-même.",
+"مجالس وغرف نوم ومعيشة وطعام من خشب الزان، بنحت يدوي وتنجيد فاخر وتفصيل على المقاس في سلطنة عُمان.":
+"Majlis, chambres, salons et salles à manger en bois de hêtre, sculpture à la main, garnissage luxueux et pièces sur mesure au Sultanat d'Oman.",
+"المجموعات":"Collections","© الروزنة للأثاث الفاخر — سلطنة عُمان":"© Al Roznah Meubles de Luxe — Sultanat d'Oman",
+"خشب الزان · نحت يدوي · تفصيل على المقاس":"Bois de hêtre · Sculpture à la main · Sur mesure",
+"واتساب":"WhatsApp","آخر الأخبار":"Dernières nouvelles",
+"تصاميم عصرية خاصة تُفصَّل لكم بأجود أنواع الخشب وتشطيب راقٍ، بأسعار تنافسية وضمان على المنتج":
+"des designs contemporains sur mesure, réalisés pour vous dans les plus beaux bois avec une finition raffinée, à des prix compétitifs avec garantie sur le produit",
+"كتالوج الروزنة الآن":"Le catalogue Al Roznah compte désormais","مصنّفة بأكواد":"classées avec les codes","إلى":"à",
+"مجالس عربية وغرف نوم وطعام من خشب الزان":"Majlis arabes, chambres et salles à manger en bois de hêtre",
+"اطلب عرض سعر أو احجز زيارة عبر واتساب":"Demander un devis ou réserver une visite via WhatsApp",
+"تابعنا على إنستغرام":"Suivez-nous sur Instagram",
+"شعار الروزنة للأثاث الفاخر":"Logo Al Roznah Meubles de Luxe","أقسام الموقع":"Sections du site",
+"فتح قائمة المفضلة":"Ouvrir la liste des favoris",
+"مجلس ملكي من الروزنة بتنجيد أزرق ونقش ذهبي وطاولة رخامية":"Majlis royal Al Roznah au garnissage bleu, sculpture dorée et table en marbre",
+"إنستغرام الروزنة @alroznah_luxury_furniture.om":"Instagram Al Roznah @alroznah_luxury_furniture.om",
+"تصاميم خاصة للمطورين العقاريين والفنادق والمطاعم والمدن الحديثة":"Designs sur mesure pour promoteurs immobiliers, hôtels, restaurants et villes modernes",
+"ابحث باسم القطعة أو كودها… مثال: RZ-07":"Rechercher par nom ou code de pièce… ex. RZ-07",
+"البحث في الكتالوج":"Rechercher dans le catalogue","تصفية حسب الفئة":"Filtrer par catégorie",
+"حرفي ينحت زخرفة نباتية في الخشب يدوياً":"Un artisan sculptant un ornement floral dans le bois à la main",
+"نوع الطلب":"Type de demande","اسمك الكريم":"Votre nom","مثال: مسقط — الخوض":"Ex. Mascate — Al Khoud",
+"المقاس التقريبي، عدد المقاعد، لون القماش، أو كود قطعة أعجبتك من الكتالوج…":
+"Dimensions approximatives, nombre de places, couleur du tissu, ou code d'une pièce qui vous a plu dans le catalogue…",
+"مراسلة الروزنة عبر واتساب":"Écrire à Al Roznah via WhatsApp","إغلاق":"Fermer","مشاريعنا":"Nos projets","من تصاميمنا للمجالس والمنشآت":"Nos designs pour majlis & établissements",
+"نماذج مختارة من كتالوج الروزنة تصلح للمجالس الخاصة والفنادق والمطاعم ومشاريع المطورين العقاريين. اضغط أي نموذج لعرض تفاصيله ومواصفاته.":
+"Modèles sélectionnés du catalogue Al Roznah, adaptés aux majlis privés, hôtels, restaurants et projets des promoteurs immobiliers. Touchez un modèle pour voir ses détails et spécifications.",
+"للفنادق والمطاعم الفاخرة":"Pour hôtels & restaurants de luxe","للمجالس الخاصة والقصور":"Pour majlis privés & palais",
+"للمجالس العربية":"Pour majlis arabes","للمشاريع السكنية الفاخرة":"Pour projets résidentiels de luxe",
+"لردهات الفنادق والصالونات":"Pour halls d'hôtels & salons","للهوية العُمانية الأصيلة":"Pour une identité omanaise authentique",
+"طاولة طعام ملكية — ١٠ مقاعد، إصدار ليلي":"Table de salle à manger royale — 10 places, édition Nuit",
+"مجلس ملكي باروك — أزرق غباري وفضي":"Majlis royal baroque — bleu poudré et argent",
+"مجلس عربي أزرق وذهبي":"Majlis arabe bleu et or",
+"طقم مجلس ملكي — أزرق غباري وذهبي":"Ensemble de majlis royal — bleu poudré et or",
+"صالون الأهرامات — ٧ قطع، ١٠ مقاعد":"Salon Al Ahramat — 7 pièces, 10 places",
+"إصدار التراث العُماني الملكي":"Édition Patrimoine Omanais Royal",
+"التفاصيل والمواصفات":"Détails & spécifications",
+"صور هذا القسم من كتالوج الروزنة، وبعضها لوحات دراسة تصميم توضيحية وليست تسليمات منجزة؛ مشروعك يُنفَّذ خصيصاً لك بالمقاس والقماش والتشطيب المتفق عليه.":
+"Les photos de cette section proviennent du catalogue Al Roznah, et certaines sont des planches d'étude de design illustratives, non des livraisons achevées ; votre projet est réalisé spécialement pour vous aux dimensions, au tissu et à la finition convenus avec vous.",
+"تقييمات العملاء":"Avis des clients","رأيك يصنع فرقاً":"Votre avis fait la différence",
+"هل تعاملت مع الروزنة؟ شاركنا تجربتك بتقييم على Google؛ تقييمك يساعد عملاء آخرين على الاختيار بثقة، ويساعدنا على تطوير حرفتنا وخدمتنا.":
+"Vous avez fait affaire avec Al Roznah ? Partagez votre expérience par un avis sur Google ; votre avis aide d'autres clients à choisir en confiance, et nous aide à développer notre artisanat et notre service.",
+"جودة خشب الزان":"Qualité du bois de hêtre","دقة النحت والتفصيل":"Précision de la sculpture & du sur-mesure",
+"التشطيب والتذهيب":"Finition & dorure","التوصيل والتركيب":"Livraison & installation","قيّمنا على Google":"Donnez-nous votre avis sur Google",
+"تنزيل الملف التعريفي":"Télécharger le profil d'entreprise","مشاركة الملف التعريفي":"Partager le profil d'entreprise",
+"اختر قطعاً من الكتالوج مع المقاسات (اختياري)":"Choisir des pièces du catalogue avec dimensions (optionnel)",
+"أضف قطعة":"Ajouter une pièce","طاولة طعام ملكية — ١٠ مقاعد، إصدار ليلي — لوحة دراسة تصميم توضيحية":"Table de salle à manger royale — 10 places, édition Nuit — planche d'étude de design illustrative",
+"مجلس ملكي باروك — أزرق غباري وفضي — لوحة دراسة تصميم توضيحية":"Majlis royal baroque — bleu poudré et argent — planche d'étude de design illustrative",
+"مجلس عربي أزرق وذهبي — صورة توضيحية":"Majlis arabe bleu et or — photo illustrative",
+"طقم مجلس ملكي — أزرق غباري وذهبي — لوحة دراسة تصميم توضيحية":"Ensemble de majlis royal — bleu poudré et or — planche d'étude de design illustrative",
+"صالون الأهرامات — ٧ قطع، ١٠ مقاعد — لوحة دراسة تصميم توضيحية":"Salon Al Ahramat — 7 pièces, 10 places — planche d'étude de design illustrative",
+"إصدار التراث العُماني الملكي — صورة توضيحية":"Édition Patrimoine Omanais Royal — photo illustrative"
+}};
+var PIECE_I18N={
+en:{
+"RZ-01":["Arabic majlis with luxury upholstery","A royal majlis in luxury velvet with gilded carving and a marble table, for receiving your guests in style.","Hand-carved beech wood","Luxury velvet · gilded carving","18k or 21k gold leaf on request · natural marble table"],
+"RZ-02":["Wide majlis with upholstered back","A wide Arabic seating arrangement with a striped upholstered back and a gilded carved frame running the length of the majlis.","Beech wood with carved frame","Velvet upholstery with matching cushions","Length to fit your majlis · degree of gilding"],
+"RZ-03":["Majlis with single chairs","A complete majlis set: a main sofa and carved single chairs in matching upholstery.","Carved beech wood","Luxury fabric, buttoned upholstery","Number of chairs · fabric colour · gold leaf"],
+"RZ-04":["Seating set with feather cushions","A calm living set with feather-filled cushions for enveloping comfort and a refined look.","Beech wood","Light natural fabric","Natural feather fill · several sizes"],
+"RZ-05":["Calmly styled seating corner","A living corner in neutral tones with balanced styling, suited to everyday family gatherings.","Beech wood","Natural linen","Arrangement of pieces to suit the space"],
+"RZ-06":["Carved single chair","A single chair with a carefully carved frame and luxury upholstery — a piece that stands out in any corner.","Hand-carved beech wood","Luxury velvet","18k or 21k gold leaf on request · upholstery colour"],
+"RZ-07":["Complete bedroom","A complete classic bedroom with a majestic bed and matching side tables.","Carved beech wood","Velvet upholstery, gilded frame","Bed size · extra pieces on request"],
+"RZ-08":["Classic bed with upholstered headboard","A bed with a buttoned upholstered headboard and a carved wooden frame with gold details.","Solid beech wood","Buttoned upholstered headboard","Upholstery colour · degree of gilding"],
+"RZ-09":["Dining set with round table","A round table on a carved base with upholstered chairs, for intimate, luxurious dining.","Carved beech wood","Light upholstery, gilded frame","Table diameter · number of chairs"],
+"RZ-10":["Sofa with natural feather fill","A wide sofa with natural feather fill for soft seating that embraces the body.","Beech wood","Natural fabric with feather cushions","Natural feather fill · several colours"],
+"RZ-11":["The carved “Rose” chair","A chair with an upholstered back crowned by a hand-carved rose — a distinctive craftsman's signature.","Beech wood with rose carving","Buttoned upholstery","Wood finish · fabric colour"],
+"RZ-12":["Bed with crown carving","A royal bed with crown carving on the headboard and carved posts with gold touches.","Carved beech wood","Luxury cream upholstery","18k or 21k gold leaf on request · several sizes"],
+"RZ-13":["Solid beech dining table","A dining table in solid beech with a rich wooden top and carved base.","Solid beech wood","Natural wood finish","Shape and size · marble or travertine top"],
+"RZ-14":["Carved storage unit","A storage unit (sideboard) with carved doors and polished brass handles.","Carved beech wood","Polished brass handles","Number of doors · natural marble top"],
+"RZ-15":["Baroque chair embroidered with roses","A luxurious classic chair with a dark carved wooden frame, a linen back embroidered with pink roses and an olive velvet seat. A design-study board showing the materials, colours and carving and embroidery details.","Dark wood hand-carved with baroque ornament","Linen back embroidered with pink roses · olive velvet seat","Velvet colour · embroidery colour · wood tone"],
+"RZ-16":["Modern walnut dining chair","A modern dining chair with curved lines in solid walnut with a natural oiled finish, a comfortable curved back and traditional joinery. A design-study board with dimensions and materials.","Curved solid walnut","Natural oiled finish bringing out the walnut grain","Linen seat upholstery · wood colour","820 mm high × 560 mm wide × 520 mm deep (adjustable)"],
+"RZ-17":["Al Bustan majlis","A royal majlis in smoked beech with emerald damask upholstery, gold-leaf carving and cream marble-topped tables. A design-study board showing the arrangement, materials and gilding details.","Carved smoked beech","Emerald damask · gold leaf on the carving","Number of seats · damask colour · marble tables","Arrangement 4+2+3+2 (adjustable to the majlis space)"],
+"RZ-18":["Champagne classic salon","A calm classic salon in champagne velvet with gold-leaf frames and a cream marble table, with a Louis sofa and curved bergère chairs. A design-study board showing the materials and colour palette.","Hand-carved gilded frame","Champagne velvet · gold leaf · cream marble","Champagne tone · number of chairs · table shape"],
+"RZ-19":["Al Roznah royal blue sofa","A three-seat sofa in light blue buttoned velvet with a white-and-gold carved frame and embroidered cushions, with matching side tables. Last date for furniture set orders: 31 August 2026.","Carved beech wood, white-and-gold frame","Royal blue velvet · embroidered cushions","Number of seats · shade of blue · side tables"],
+"RZ-20":["Calm curves living room","A modern living room with a wide curved sofa in beige bouclé, a round swivel chair and nesting tables with marble tops and bronze frames, with walnut touches. A design-study board showing the materials and layout.","Fully upholstered curved frame","Beige bouclé · natural marble · bronze · walnut","Sofa direction and size · bouclé colour · number of tables"],
+"RZ-21":["Blue and gold Arabic majlis","A luxurious Arabic majlis in blue velvet with gold embroidery, gilded cushions and natural marble tables, in an authentic setting of Arabic arches and mashrabiya.","Connected Arabic majlis frame, made to measure","Blue velvet embroidered with gold","Majlis length and direction · shade of blue · marble tables"],
+"RZ-22":["Detail: blue velvet embroidered with gold","A close-up of our craft: rich blue velvet with gold floral embroidery over a carved, gilded wooden frame. See the material up close before choosing your piece's finish.","Carved, gilded wooden frame","Blue velvet with gold embroidery","Embroidery pattern · velvet colour · degree of gilding"],
+"RZ-23":["Blue gilded majlis set","A complete majlis set in blue velvet embroidered with gold, with lattice-carved gilded wooden frames and natural marble tables.","Wood carved with gilded lattice ornament","Blue velvet · gold embroidery · natural marble","Number of chairs · velvet colour · table shape"],
+"RZ-24":["Earthy Omani heritage majlis","A majlis from Omani heritage with dark inlaid wooden frames, carved mashrabiya and earthy cushions with palm and traditional motifs, with an inlaid centre table.","Dark inlaid wood with carved mashrabiya","Natural fabric · earthy cushions with palm motifs","Majlis length · cushion colours · inlaid table"],
+"RZ-25":["Striped heritage majlis","A heritage majlis in striped fabric with traditional ornament and clay-toned cushions, with inlaid wooden frames and natural travertine tables.","Wood inlaid with geometric ornament","Striped heritage fabric · clay cushions","Number of sofas · stripe colour · travertine tables"],
+"RZ-26":["Classic beige living set","A calm living set in beige fabric with dark carved wooden frames and curved chairs, with an organically shaped travertine table.","Dark carved wood","Natural beige fabric · patterned cushions","Number of chairs · shade of beige · table shape"],
+"RZ-27":["Omani Heritage edition","An Omani heritage collection combining a master bedroom and a heritage majlis seating set, in hand-carved wood, natural linen and brass details. Proudly made in Oman. A design-study board showing the pieces and materials.","Wood hand-carved with Omani ornament","Natural linen · embroidered fabric · brass","Bedroom, majlis set, or the full collection · accompanying pieces"],
+"RZ-28":["Royal Golden Elegance collection","A royal seating set in carved gilded beech with luxury fabric and natural marble tables: a three-seat sofa, chairs and side tables. A design-study board showing the pieces and materials.","Carved gilded beech","Luxury beige fabric · natural marble","Degree of gilding · number of chairs · fabric colour"],
+"RZ-29":["Royal Wooden Elegance collection","A classic seating set in dark carved beech with light luxury fabric and natural marble tables: a three-seat sofa and two curved chairs. A design-study board showing the pieces and materials.","Dark carved beech","Light luxury fabric · natural marble","Wood tone · number of chairs · fabric colour"],
+"RZ-30":["Rose Garden — royal seating set","A seven-seat royal seating set combining classic European elegance with delicate floral embroidery, in carved gilded beech frames with a polished marble table. A design-study board showing the pieces and materials.","Carved gilded beech","Floral embroidery · soft bouclé · polished marble","Number of seats · embroidery colour · degree of gilding","7-seat set: three-seat sofa + 2 armchairs + 2 side chairs (adjustable)"],
+"RZ-31":["Royal Omani Heritage edition","A five-piece baroque salon in red beech with champagne gold leaf, traditional Omani embroidered fabric and burgundy velvet cushions, centred on a carved mandoos table with brass studs. A design-study board; the second photo shows the full set in scene.","Red beech with baroque carving and champagne gold leaf","Beige Omani embroidery · burgundy velvet · carved mandoos","Number of pieces · velvet colour · mandoos table","5-piece baroque salon (adjustable to the space)"],
+"RZ-32":["Majlis Collection No. 01 — Timeless Elegance","A luxurious floral salon with confidence: a curved buttoned sofa in beige bouclé with embroidered linen cushions, in a carved wooden frame in champagne gold, with a white marble coffee table with gold veining. A design-study board showing materials, colours and carving and embroidery details.","Hand-carved wood in champagne gold","Beige bouclé · embroidered linen · white marble with gold veining","Number of seats · shade of beige · marble table shape","Sofa back height 1100 mm (adjustable to size)"],
+"RZ-33":["Modern classic dining collection","A modern classic dining room in beech wood with a natural matte finish, with travertine stone and natural oat linen, linen-upholstered chairs and a fluted table edge. A design-study board showing materials and dimensions.","Solid beech with natural matte finish","Natural linen · travertine · fluted edge","Number of chairs · table length · linen or other upholstery","Table 1800 × 750 mm high (adjustable) · chair seat height 45 cm"],
+"RZ-34":["Royal dining table — 10 seats, Night edition","A royal dining room in warm crystal chandelier light: a table with a white Omani marble top with gold veining and a carved walnut frame with 18k or 21k gold leaf on request, high-back chairs in dusty blue velvet buttoned with crystal, and a marble sideboard with gilded carving. A design-study board showing materials and plan.","Solid walnut with baroque carving and 18k or 21k gold leaf on request","Dusty blue velvet with crystal buttons · white Omani marble · ivory and gold silk sadu","Number of seats · shade of blue · accompanying sideboard","Table 300 × 120 cm · 10 seats · 600 × 400 cm room in the plan (adjustable)"],
+"RZ-35":["Royal majlis set — dusty blue and gold","A royal palace majlis set: a three-seat sofa and throne chairs in royal blue velvet with sadu pattern, in carved walnut frames with 18k or 21k gold leaf on request, and a coffee table with a white Omani marble top with gold veining. A design-study board showing materials and carving details.","Solid walnut carved, with 18k or 21k gold leaf on request","Royal blue velvet · silk sadu · white Omani marble","Number of chairs · shade of blue · marble table size"],
+"RZ-36":["Developed Omani Heritage chair","A signature chair from the “Developed Heritage — Omani Edition” collection: a hand-carved gilded frame and a dusty blue velvet back embroidered with sadu pattern, with a majlis sofa and coffee table with Omani carving. A design-study board showing materials and colour palette.","Carved, gilded wooden frame","Dusty blue velvet · sadu-embroidered linen · beige Omani marble","Velvet colour · embroidery pattern · degree of gilding"],
+"RZ-37":["Royal baroque majlis — dusty blue and silver","A royal baroque majlis in the calm of dusty blue and silver: buttoned sofas and bergère chairs in dusty blue velvet with hand-carved wooden frames in silver leaf, and a feature wall of pink onyx and chevron walnut. A design-study board showing layout and materials.","Hand-carved wood with silver leaf · chevron walnut","Royal dusty blue velvet · pink onyx · silk tassels","Number of sofas and chairs · shade of blue · feature wall","Sofa 210 cm · oval table 120 × 70 cm · 600 × 500 cm room plan (adjustable)"],
+"RZ-38":["Royal majlis — blue and gold edition","The Royal Majlis collection — dusty blue and gold edition, a handmade limited edition: a sofa and chairs in royal blue velvet with lattice carving in 18k or 21k gold leaf on request, and an Omani marble table with gold veining.","Wood with lattice carving and 18k or 21k gold leaf on request","Royal blue velvet · Omani marble with gold veining","Number of chairs · shade of blue · marble table size"],
+"RZ-39":["Al Ahramat salon — 7 pieces, 10 seats","A royal baroque salon of seven pieces and ten seats in a champagne gold edition: red beech with baroque carving and gold leaf, beige babli fabric density 38, and an oval table with a white Calacatta marble top. A design-study board showing materials and carving details.","Red beech carved with champagne gold leaf · matte finish","Beige babli fabric density 38 · white Calacatta marble","Number of pieces and seats · fabric colour · degree of gilding","7 pieces · 10 seats · oval table 120 × 60 cm (adjustable)"],
+"RZ-40":["Classic royal living room","A classic royal living room with timeless elegance and calm comfort: beech with a gold finish, velvet and embroidered jacquard, decorative tassels and an ivory beige marble table, with matching sofas and chairs. A design-study board showing the pieces, their dimensions and materials.","Beech with carved gold finish","Velvet and embroidered jacquard · tassels · ivory beige marble","Arrangement of pieces · fabric colour · degree of gilding","Three-seat sofa 230×95×105 cm · two-seat sofa 170×95×105 cm · chair 75×80×95 cm · table 120×70×50 cm"],
+"RZ-41":["Developed Heritage chair embroidered with roses","A signature chair from the “Developed Heritage” collection: a carved gilded frame, a linen back embroidered with roses and a dusty blue velvet seat, with a buttoned sofa and a beige marble-topped coffee table. A design-study board showing materials and embroidery details.","Carved, gilded wooden frame · walnut veneer","Dusty blue velvet · floral-embroidered linen · beige marble","Velvet colour · embroidery pattern · degree of gilding"]
+},
+fr:{
+"RZ-01":["Majlis arabe au garnissage luxueux","Un majlis royal en velours luxueux, sculpture dorée et table en marbre, pour recevoir vos invités avec prestance.","Bois de hêtre sculpté à la main","Velours luxueux · sculpture dorée","Feuille d'or 18 ou 21 carats sur demande · table en marbre naturel"],
+"RZ-02":["Grand majlis au dossier garni","Une grande assise arabe au dossier garni rayé et au cadre sculpté doré courant sur toute la longueur du majlis.","Bois de hêtre au cadre sculpté","Garnissage velours et coussins assortis","Longueur selon votre majlis · degré de dorure"],
+"RZ-03":["Majlis avec fauteuils individuels","Un ensemble de majlis complet : un canapé principal et des fauteuils individuels sculptés au garnissage assorti.","Bois de hêtre sculpté","Tissu luxueux, garnissage capitonné","Nombre de fauteuils · couleur du tissu · feuille d'or"],
+"RZ-04":["Ensemble d'assises aux coussins de plumes","Un ensemble de salon apaisé aux coussins garnis de plumes, pour un confort enveloppant et une allure raffinée.","Bois de hêtre","Tissu naturel clair","Garnissage en plumes naturelles · plusieurs dimensions"],
+"RZ-05":["Coin salon à l'harmonie apaisée","Un coin salon aux tons neutres et à la composition équilibrée, adapté aux réunions familiales du quotidien.","Bois de hêtre","Lin naturel","Disposition des pièces selon l'espace"],
+"RZ-06":["Fauteuil individuel sculpté","Un fauteuil individuel au cadre soigneusement sculpté et au garnissage luxueux, une pièce qui se distingue dans tous les coins.","Bois de hêtre sculpté à la main","Velours luxueux","Feuille d'or 18 ou 21 carats sur demande · couleur du garnissage"],
+"RZ-07":["Chambre complète","Une chambre classique complète au lit majestueux et tables de chevet assorties.","Bois de hêtre sculpté","Garnissage velours, cadre doré","Dimension du lit · pièces supplémentaires sur demande"],
+"RZ-08":["Lit classique à tête de lit garnie","Un lit à la tête de lit capitonnée et au cadre en bois sculpté aux détails dorés.","Bois de hêtre massif","Tête de lit garnie capitonnée","Couleur du garnissage · degré de dorure"],
+"RZ-09":["Ensemble de salle à manger à table ronde","Une table ronde sur pied sculpté et des chaises garnies, pour des repas intimes et luxueux.","Bois de hêtre sculpté","Garnissage clair, cadre doré","Diamètre de la table · nombre de chaises"],
+"RZ-10":["Canapé garni de plumes naturelles","Un grand canapé garni de plumes naturelles, pour une assise douce qui enveloppe le corps.","Bois de hêtre","Tissu naturel et coussins de plumes","Garnissage en plumes naturelles · plusieurs couleurs"],
+"RZ-11":["Le fauteuil sculpté « Rose »","Un fauteuil au dossier garni couronné d'une rose sculptée à la main, signature distinctive de l'artisan.","Bois de hêtre à la sculpture de rose","Garnissage capitonné","Finition du bois · couleur du tissu"],
+"RZ-12":["Lit à la sculpture en couronne","Un lit royal à la sculpture en couronne sur la tête de lit et aux montants sculptés aux touches dorées.","Bois de hêtre sculpté","Garnissage crème luxueux","Feuille d'or 18 ou 21 carats sur demande · plusieurs dimensions"],
+"RZ-13":["Table de salle à manger en hêtre massif","Une table de salle à manger en hêtre massif au plateau de bois riche et au pied sculpté.","Bois de hêtre massif","Finition bois naturel","Forme et dimensions · plateau en marbre ou travertin"],
+"RZ-14":["Meuble de rangement sculpté","Un meuble de rangement (buffet) aux portes sculptées et poignées en laiton poli.","Bois de hêtre sculpté","Poignées en laiton poli","Nombre de portes · plateau en marbre naturel"],
+"RZ-15":["Fauteuil baroque brodé de roses","Un fauteuil classique luxueux au cadre en bois foncé sculpté, dossier en lin brodé de roses roses et assise en velours olive. Planche d'étude de design montrant les matériaux, les couleurs et les détails de sculpture et de broderie.","Bois foncé sculpté à la main aux ornements baroques","Dossier en lin brodé de roses roses · assise en velours olive","Couleur du velours · couleur de la broderie · teinte du bois"],
+"RZ-16":["Chaise de salle à manger moderne en noyer","Une chaise de salle à manger moderne aux lignes courbes, en noyer massif à la finition naturelle huilée, dossier courbe confortable et assemblages traditionnels. Planche d'étude de design avec dimensions et matériaux.","Noyer massif courbe","Finition naturelle huilée révélant les veines du noyer","Assise garnie de lin · couleur du bois","820 mm de haut × 560 mm de large × 520 mm de profondeur (ajustable)"],
+"RZ-17":["Majlis Al Bustan","Un majlis royal en hêtre fumé au garnissage de damas émeraude, sculptures à la feuille d'or et tables au plateau de marbre crème. Planche d'étude de design montrant la composition, les matériaux et les détails de dorure.","Hêtre fumé sculpté","Damas émeraude · feuille d'or sur les sculptures","Nombre de places · couleur du damas · tables en marbre","Composition 4+2+3+2 (ajustable à l'espace du majlis)"],
+"RZ-18":["Salon classique champagne","Un salon classique apaisé en velours champagne, cadres à la feuille d'or et table en marbre crème, avec canapé Louis et fauteuils bergère courbes. Planche d'étude de design montrant les matériaux et la palette de couleurs.","Cadre sculpté à la main et doré","Velours champagne · feuille d'or · marbre crème","Teinte champagne · nombre de fauteuils · forme de la table"],
+"RZ-19":["Canapé bleu royal Al Roznah","Un canapé trois places en velours bleu clair capitonné, cadre sculpté blanc et or et coussins brodés, avec tables d'appoint assorties. Dernière date pour les commandes d'ensembles de meubles : 31 août 2026.","Bois de hêtre sculpté, cadre blanc et or","Velours bleu royal · coussins brodés","Nombre de places · nuance de bleu · tables d'appoint"],
+"RZ-20":["Salon aux courbes apaisées","Un salon moderne au grand canapé courbe en bouclé beige, fauteuil rond pivotant et tables gigognes aux plateaux de marbre et cadres en bronze, avec touches de noyer. Planche d'étude de design montrant les matériaux et la disposition.","Structure courbe entièrement garnie","Bouclé beige · marbre naturel · bronze · noyer","Sens et taille du canapé · couleur du bouclé · nombre de tables"],
+"RZ-21":["Majlis arabe bleu et or","Un majlis arabe luxueux en velours bleu à la broderie dorée, coussins dorés et tables en marbre naturel, dans un décor authentique d'arcs et de moucharabiehs arabes.","Structure de majlis arabe continue, sur mesure","Velours bleu brodé d'or","Longueur et sens du majlis · nuance de bleu · tables en marbre"],
+"RZ-22":["Détail : velours bleu brodé d'or","Un gros plan sur notre artisanat : un riche velours bleu à la broderie florale dorée sur un cadre en bois sculpté et doré. Découvrez le matériau de près avant de choisir la finition de votre pièce.","Cadre en bois sculpté et doré","Velours bleu à la broderie dorée","Motif de broderie · couleur du velours · degré de dorure"],
+"RZ-23":["Ensemble de majlis bleu doré","Un ensemble de majlis complet en velours bleu brodé d'or, cadres en bois à la sculpture ajourée dorée et tables en marbre naturel.","Bois sculpté à l'ornement ajouré doré","Velours bleu · broderie dorée · marbre naturel","Nombre de fauteuils · couleur du velours · forme des tables"],
+"RZ-24":["Majlis du patrimoine omanais aux tons terreux","Un majlis du patrimoine omanais aux cadres en bois foncé marqueté, moucharabiehs sculptés et coussins terreux aux motifs de palmiers et ornements traditionnels, avec table centrale marquetée.","Bois foncé marqueté au moucharabieh sculpté","Tissu naturel · coussins terreux aux motifs de palmiers","Longueur du majlis · couleurs des coussins · table marquetée"],
+"RZ-25":["Majlis du patrimoine rayé","Un majlis du patrimoine au tissu rayé aux ornements traditionnels et coussins argile, cadres en bois marqueté et tables en travertin naturel.","Bois marqueté aux ornements géométriques","Tissu rayé du patrimoine · coussins argile","Nombre de canapés · couleur des rayures · tables en travertin"],
+"RZ-26":["Ensemble de salon beige classique","Un ensemble de salon apaisé au tissu beige, cadres en bois foncé sculpté et fauteuils courbes, avec table en travertin à la forme organique.","Bois foncé sculpté","Tissu beige naturel · coussins à motifs","Nombre de fauteuils · nuance de beige · forme de la table"],
+"RZ-27":["Édition Patrimoine Omanais","Une collection du patrimoine omanais réunissant une chambre principale et un ensemble d'assises de majlis du patrimoine, en bois sculpté à la main, lin naturel et détails en laiton. Fièrement fabriqué à Oman. Planche d'étude de design montrant les pièces et les matériaux.","Bois sculpté à la main aux ornements omanais","Lin naturel · tissu brodé · laiton","Chambre, ensemble de majlis ou collection complète · pièces d'accompagnement"],
+"RZ-28":["Collection Élégance Royale Dorée","Un ensemble d'assises royal en hêtre sculpté doré, tissu luxueux et tables en marbre naturel : canapé trois places, fauteuils et tables d'appoint. Planche d'étude de design montrant les pièces et les matériaux.","Hêtre sculpté doré","Tissu beige luxueux · marbre naturel","Degré de dorure · nombre de fauteuils · couleur du tissu"],
+"RZ-29":["Collection Élégance Royale en Bois","Un ensemble d'assises classique en hêtre foncé sculpté, tissu clair luxueux et tables en marbre naturel : canapé trois places et deux fauteuils courbes. Planche d'étude de design montrant les pièces et les matériaux.","Hêtre foncé sculpté","Tissu clair luxueux · marbre naturel","Teinte du bois · nombre de fauteuils · couleur du tissu"],
+"RZ-30":["Jardin de Roses — ensemble d'assises royal","Un ensemble d'assises royal de sept places alliant l'élégance européenne classique à une délicate broderie florale, cadres en hêtre sculpté doré et table en marbre poli. Planche d'étude de design montrant les pièces et les matériaux.","Hêtre sculpté doré","Broderie florale · bouclé doux · marbre poli","Nombre de places · couleur de la broderie · degré de dorure","Ensemble 7 places : canapé trois places + 2 fauteuils + 2 chaises d'appoint (ajustable)"],
+"RZ-31":["Édition Patrimoine Omanais Royal","Un salon baroque de cinq pièces en hêtre rouge à la feuille d'or champagne, tissu brodé traditionnel omanais et coussins en velours bordeaux, centré sur une table mandoos sculptée aux clous en laiton. Planche d'étude de design ; la deuxième photo montre l'ensemble complet en situation.","Hêtre rouge à la sculpture baroque et feuille d'or champagne","Broderie omanaise beige · velours bordeaux · mandoos sculpté","Nombre de pièces · couleur du velours · table mandoos","Salon baroque de 5 pièces (ajustable à l'espace)"],
+"RZ-32":["Collection Majlis n° 01 — Élégance Intemporelle","Un salon fleuri luxueux et assuré : canapé courbe capitonné en bouclé beige et coussins en lin brodé, cadre en bois sculpté or champagne et table basse en marbre blanc aux veines dorées. Planche d'étude de design montrant matériaux, couleurs et détails de sculpture et de broderie.","Bois sculpté à la main or champagne","Bouclé beige · lin brodé · marbre blanc aux veines dorées","Nombre de places · nuance de beige · forme de la table en marbre","Hauteur du dossier du canapé 1100 mm (ajustable)"],
+"RZ-33":["Collection de salle à manger classique moderne","Une salle à manger classique moderne en bois de hêtre à la finition naturelle mate, avec pierre de travertin et lin naturel avoine, chaises garnies de lin et chant de table cannelé. Planche d'étude de design montrant matériaux et dimensions.","Hêtre massif à la finition naturelle mate","Lin naturel · travertin · chant cannelé","Nombre de chaises · longueur de la table · garnissage lin ou autre tissu","Table 1800 × 750 mm de haut (ajustable) · hauteur d'assise 45 cm"],
+"RZ-34":["Table de salle à manger royale — 10 places, édition Nuit","Une salle à manger royale à la chaude lumière d'un lustre en cristal : table au plateau de marbre omanais blanc aux veines dorées, cadre en noyer sculpté à la feuille d'or 18 ou 21 carats sur demande, chaises à haut dossier en velours bleu poudré capitonné de cristal et buffet en marbre à la sculpture dorée. Planche d'étude de design montrant matériaux et plan.","Noyer massif à la sculpture baroque et feuille d'or 18 ou 21 carats sur demande","Velours bleu poudré aux boutons de cristal · marbre omanais blanc · sadu de soie ivoire et or","Nombre de places · nuance de bleu · buffet d'accompagnement","Table 300 × 120 cm · 10 places · pièce de 600 × 400 cm sur le plan (ajustable)"],
+"RZ-35":["Ensemble de majlis royal — bleu poudré et or","Un ensemble de majlis de palais royal : canapé trois places et fauteuils-trônes en velours bleu royal au motif sadu, cadres en noyer sculpté à la feuille d'or 18 ou 21 carats sur demande et table basse au plateau de marbre omanais blanc aux veines dorées. Planche d'étude de design montrant matériaux et détails de sculpture.","Noyer massif sculpté, feuille d'or 18 ou 21 carats sur demande","Velours bleu royal · sadu de soie · marbre omanais blanc","Nombre de fauteuils · nuance de bleu · dimension de la table en marbre"],
+"RZ-36":["Fauteuil Patrimoine Omanais Développé","Un fauteuil signature de la collection « Patrimoine Développé — Édition Omanaise » : cadre doré sculpté à la main et dossier en velours bleu poudré brodé au motif sadu, avec canapé de majlis et table basse à la sculpture omanaise. Planche d'étude de design montrant matériaux et palette de couleurs.","Cadre en bois sculpté et doré","Velours bleu poudré · lin brodé sadu · marbre omanais beige","Couleur du velours · motif de broderie · degré de dorure"],
+"RZ-37":["Majlis royal baroque — bleu poudré et argent","Un majlis royal baroque au calme du bleu poudré et de l'argent : canapés capitonnés et fauteuils bergère en velours bleu poudré, cadres en bois sculpté à la feuille d'argent et mur d'accent en onyx rose et noyer chevron. Planche d'étude de design montrant disposition et matériaux.","Bois sculpté à la main à la feuille d'argent · noyer chevron","Velours bleu poudré royal · onyx rose · glands de soie","Nombre de canapés et fauteuils · nuance de bleu · mur d'accent","Canapé 210 cm · table ovale 120 × 70 cm · plan de pièce 600 × 500 cm (ajustable)"],
+"RZ-38":["Majlis royal — édition bleu et or","La collection Majlis Royal — édition bleu poudré et or, édition limitée faite main : canapé et fauteuils en velours bleu royal, sculpture ajourée à la feuille d'or 18 ou 21 carats sur demande et table en marbre omanais aux veines dorées.","Bois à la sculpture ajourée et feuille d'or 18 ou 21 carats sur demande","Velours bleu royal · marbre omanais aux veines dorées","Nombre de fauteuils · nuance de bleu · dimension de la table en marbre"],
+"RZ-39":["Salon Al Ahramat — 7 pièces, 10 places","Un salon baroque royal de sept pièces et dix places en édition or champagne : hêtre rouge à la sculpture baroque et feuille d'or, tissu babli beige densité 38 et table ovale au plateau de marbre Calacatta blanc. Planche d'étude de design montrant matériaux et détails de sculpture.","Hêtre rouge sculpté à la feuille d'or champagne · finition mate","Tissu babli beige densité 38 · marbre Calacatta blanc","Nombre de pièces et de places · couleur du tissu · degré de dorure","7 pièces · 10 places · table ovale 120 × 60 cm (ajustable)"],
+"RZ-40":["Salon royal classique","Un salon royal classique à l'élégance intemporelle et au confort apaisé : hêtre à la finition dorée, velours et jacquard brodé, glands décoratifs et table en marbre beige ivoire, canapés et fauteuils assortis. Planche d'étude de design montrant les pièces, leurs dimensions et les matériaux.","Hêtre à la finition dorée sculptée","Velours et jacquard brodé · glands · marbre beige ivoire","Composition des pièces · couleur du tissu · degré de dorure","Canapé trois places 230×95×105 cm · canapé deux places 170×95×105 cm · fauteuil 75×80×95 cm · table 120×70×50 cm"],
+"RZ-41":["Fauteuil Patrimoine Développé brodé de roses","Un fauteuil signature de la collection « Patrimoine Développé » : cadre doré sculpté, dossier en lin brodé de roses et assise en velours bleu poudré, avec canapé capitonné et table basse au plateau de marbre beige. Planche d'étude de design montrant matériaux et détails de broderie.","Cadre en bois sculpté et doré · placage de noyer","Velours bleu poudré · lin brodé floral · marbre beige","Couleur du velours · motif de broderie · degré de dorure"]
+}};
+
+
+/* quote form: choose catalog pieces with sizes */
+var pickedPieces=[];
+function renderPiecePicker(){
+  var sel=document.getElementById("pieceSelect"); if(!sel) return;
+  var cur=sel.value;
+  sel.innerHTML='<option value="">'+T("choosePiece")+'</option>'+PIECES.map(function(p){
+    return '<option value="'+p.code+'">'+esc(locPiece(p).name)+' ('+p.code+') — '+catName(p.cat)+'</option>';
+  }).join("");
+  sel.value=cur;
+  document.getElementById("pickedList").innerHTML=pickedPieces.map(function(it){
+    var p=PIECES.filter(function(x){return x.code===it.code})[0];
+    return '<div class="picked-row"><b>'+esc(locPiece(p).name)+' <span class="ltr">('+p.code+')</span></b>'
+      +'<input type="text" data-size-for="'+p.code+'" value="'+esc(it.size)+'" placeholder="'+T("pieceSizePh")+'" aria-label="'+T("msgSizeOne")+' '+esc(locPiece(p).name)+'">'
+      +'<button class="rm" type="button" data-remove-piece="'+p.code+'" aria-label="'+T("removePiece")+' '+esc(locPiece(p).name)+'">×</button></div>';
+  }).join("");
+}
+document.addEventListener("input",function(e){
+  var inp=e.target.closest?e.target.closest("[data-size-for]"):null;
+  if(!inp) return;
+  var it=pickedPieces.filter(function(x){return x.code===inp.getAttribute("data-size-for")})[0];
+  if(it) it.size=inp.value;
+});
+
+/* company profile for developers & hotels: download / share */
+var PROFILE_I18N={
+ ar:{file:"Al-Roznah-Company-Profile.html",dir:"rtl",lang:"ar",
+  title:"الروزنة للأثاث الفاخر — ملف تعريفي",
+  sub:"تصاميم خاصة للمطورين العقاريين والفنادق والمطاعم والمدن الحديثة",
+  about:"الروزنة للأثاث الفاخر في سلطنة عُمان: مجالس وغرف نوم ومعيشة وطعام من خشب الزان، نحت يدوي وتنجيد فاخر وتفصيل على المقاس، مع خيار ورق ذهب عيار ١٨ أو ٢١ حسب الطلب، وتوصيل وتركيب داخل سلطنة عُمان.",
+  offer:"للمطورين العقاريين والفنادق والمطاعم والمدن الحديثة: تصاميم عصرية خاصة تُفصَّل لكم بأجود أنواع الخشب وتشطيب راقٍ، بأسعار تنافسية وضمان على المنتج.",
+  heads:["ماذا نقدّم","المجموعات","المواد","خطوات العمل","تواصل معنا"],
+  services:["تصاميم عصرية خاصة للمشاريع والمنشآت","تفصيل على المقاس: الطول والعمق وعدد المقاعد","تشطيب من اختياركم: لون الخشب والقماش ودرجة التذهيب","أسعار تنافسية وضمان على المنتج","توصيل وتركيب داخل سلطنة عُمان"],
+  steps:["اختيار المواد وعرض سعر واضح","القياس والتصميم على مقاس المساحة","النحت والتنجيد والتشطيب النهائي","التسليم والتركيب في الموقع"],
+  catalog:"كتالوج الروزنة: ٤١ قطعة مصنّفة بأكواد RZ-01 إلى RZ-41.",
+  contact:["واتساب: +968 7719 8577","الهاتف: +968 9966 9469","إنستغرام: @alroznah_luxury_furniture.om"]},
+ en:{file:"Al-Roznah-Company-Profile.html",dir:"ltr",lang:"en",
+  title:"Al Roznah Luxury Furniture — Company Profile",
+  sub:"Bespoke designs for real-estate developers, hotels, restaurants and modern cities",
+  about:"Al Roznah Luxury Furniture in the Sultanate of Oman: majlis, bedrooms, living and dining rooms in beech wood, hand carving, luxury upholstery and made-to-measure pieces, with optional 18k or 21k gold leaf on request, and delivery and installation across Oman.",
+  offer:"For real-estate developers, hotels, restaurants and modern cities: bespoke contemporary designs made for you from the finest woods with a refined finish, at competitive prices with a product warranty.",
+  heads:["What we offer","Collections","Materials","How we work","Contact us"],
+  services:["Bespoke contemporary designs for projects and establishments","Made to measure: length, depth and number of seats","A finish of your choice: wood colour, fabric and degree of gilding","Competitive prices and a product warranty","Delivery and installation across the Sultanate of Oman"],
+  steps:["Choosing materials and a clear quote","Measuring and design to fit the space","Carving, upholstery and final finish","Delivery and installation on site"],
+  catalog:"The Al Roznah catalog: 41 pieces classified with codes RZ-01 to RZ-41.",
+  contact:["WhatsApp: +968 7719 8577","Phone: +968 9966 9469","Instagram: @alroznah_luxury_furniture.om"]},
+ fr:{file:"Al-Roznah-Profil-Entreprise.html",dir:"ltr",lang:"fr",
+  title:"Al Roznah Meubles de Luxe — Profil d'entreprise",
+  sub:"Designs sur mesure pour promoteurs immobiliers, hôtels, restaurants et villes modernes",
+  about:"Al Roznah Meubles de Luxe au Sultanat d'Oman : majlis, chambres, salons et salles à manger en bois de hêtre, sculpture à la main, garnissage luxueux et pièces sur mesure, avec feuille d'or 18 ou 21 carats en option sur demande, livraison et installation partout à Oman.",
+  offer:"Pour les promoteurs immobiliers, les hôtels, les restaurants et les villes modernes : des designs contemporains sur mesure, réalisés pour vous dans les plus beaux bois avec une finition raffinée, à des prix compétitifs avec garantie sur le produit.",
+  heads:["Ce que nous offrons","Collections","Matériaux","Nos étapes","Contactez-nous"],
+  services:["Designs contemporains sur mesure pour projets et établissements","Sur mesure : longueur, profondeur et nombre de places","Une finition à votre choix : couleur du bois, tissu et degré de dorure","Prix compétitifs et garantie sur le produit","Livraison et installation partout au Sultanat d'Oman"],
+  steps:["Choix des matériaux et devis clair","Mesures et design aux dimensions de l'espace","Sculpture, garnissage et finition finale","Livraison et installation sur place"],
+  catalog:"Le catalogue Al Roznah : 41 pièces classées avec les codes RZ-01 à RZ-41.",
+  contact:["WhatsApp : +968 7719 8577","Téléphone : +968 9966 9469","Instagram : @alroznah_luxury_furniture.om"]}
+};
+function profileData(){return PROFILE_I18N[lang]||PROFILE_I18N.ar}
+function profileText(){
+  var d=profileData();
+  return d.title+"\n"+d.sub+"\n\n"+d.about+"\n\n"+d.offer+"\n\n"+d.catalog+"\n\n"
+    +d.heads[4]+":\n"+d.contact.join("\n");
+}
+function profileHtml(){
+  var d=profileData();
+  function list(items){return "<ul>"+items.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ul>"}
+  var cats=CATS.map(function(c,i){return catName(i)});
+  var mats=MATS.map(function(m,i){var o=(MATS_I18N[lang]||[])[i];return o?o[0]:m.n});
+  return "<!doctype html><html lang=\""+d.lang+"\" dir=\""+d.dir+"\"><head><meta charset=\"utf-8\">"
+    +"<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>"+esc(d.title)+"</title>"
+    +"<style>body{margin:0;background:#f7f0e2;color:#2e2013;font-family:Georgia,serif;line-height:1.8}"
+    +".page{max-width:820px;margin:0 auto;padding:48px 28px}h1{color:#261809;font-size:2.2rem;margin:0 0 6px}"
+    +".sub{color:#9a722c;font-weight:bold;margin:0 0 24px}h2{color:#4a3421;border-bottom:1px solid #c8a45d;padding-bottom:6px;margin:34px 0 12px}"
+    +".offer{background:#211305;color:#f0e2c8;border:1px solid #c8a45d;border-radius:16px;padding:22px 26px}"
+    +"ul{padding-inline-start:22px}li{margin:4px 0}.contact{font-weight:bold}</style></head><body><div class=\"page\">"
+    +"<h1>"+esc(d.title)+"</h1><p class=\"sub\">"+esc(d.sub)+"</p><p>"+esc(d.about)+"</p>"
+    +"<div class=\"offer\">"+esc(d.offer)+"</div>"
+    +"<h2>"+esc(d.heads[0])+"</h2>"+list(d.services)
+    +"<h2>"+esc(d.heads[1])+"</h2><p>"+esc(d.catalog)+"</p>"+list(cats)
+    +"<h2>"+esc(d.heads[2])+"</h2>"+list(mats)
+    +"<h2>"+esc(d.heads[3])+"</h2>"+list(d.steps)
+    +"<h2>"+esc(d.heads[4])+"</h2><p class=\"contact\">"+d.contact.map(esc).join("<br>")+"</p>"
+    +"</div><script>(function(){fetch('https://abacus.jasoncameron.dev/hit/alroznah-yousufalabri/visits').then(r=>r.json()).then(d=>{document.querySelectorAll('[data-visits],.visits-count,#visits-count').forEach(e=>e.textContent=d.value)}).catch(()=>{})})();</script></body></html>";
+}
+function initProfile(){
+  var dl=document.getElementById("profileDownload"), sh=document.getElementById("profileShare"),
+      note=document.getElementById("profileNote");
+  if(dl) dl.addEventListener("click",function(){
+    var blob=new Blob([profileHtml()],{type:"text/html;charset=utf-8"});
+    var a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);
+    a.download=profileData().file;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href)},4000);
+  });
+  if(sh) sh.addEventListener("click",function(){
+    var text=profileText();
+    if(navigator.share){
+      navigator.share({title:T("shareTitle"),text:text}).catch(function(){});
+    } else if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ if(note) note.textContent=T("shareCopied"); });
+    } else if(note){ note.textContent=text; }
+  });
+  var addBtn=document.getElementById("addPieceBtn");
+  if(addBtn) addBtn.addEventListener("click",function(){
+    var sel=document.getElementById("pieceSelect");
+    var code=sel.value; if(!code) return;
+    if(!pickedPieces.some(function(x){return x.code===code})) pickedPieces.push({code:code,size:""});
+    renderPiecePicker();
+    var inp=document.querySelector('[data-size-for="'+code+'"]');
+    if(inp) inp.focus();
+  });
+}
+
+/* static text/attribute translation: originals are captured once, then swapped per language */
+var staticTexts=[], staticAttrs=[];
+function inDynamic(el){
+  return el.closest && el.closest("#grid,#chips,#cats,#mats,#pickCats,#footCats,#sheetBody,#favCount");
+}
+function captureStatic(){
+  var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+  var node;
+  while(node=walker.nextNode()){
+    var core=node.nodeValue.trim();
+    if(!core) continue;
+    if(node.parentElement && inDynamic(node.parentElement)) continue;
+    staticTexts.push({node:node,core:core,lead:node.nodeValue.match(/^\s*/)[0],trail:node.nodeValue.match(/\s*$/)[0]});
+  }
+  document.querySelectorAll("[placeholder],[aria-label],[alt],[title]").forEach(function(el){
+    if(inDynamic(el)) return;
+    ["placeholder","aria-label","alt","title"].forEach(function(a){
+      if(el.hasAttribute(a)) staticAttrs.push({el:el,attr:a,core:el.getAttribute(a)});
+    });
+  });
+}
+function applyStatic(){
+  var dict=TEXT_I18N[lang]||{};
+  staticTexts.forEach(function(t){
+    t.node.nodeValue = t.lead+(dict[t.core]||t.core)+t.trail;
+  });
+  staticAttrs.forEach(function(t){
+    t.el.setAttribute(t.attr, dict[t.core]||t.core);
+  });
+}
+function setLang(l){
+  lang=l;
+  document.documentElement.lang=l;
+  document.documentElement.dir=(l==="ar")?"rtl":"ltr";
+  document.title=T("title");
+  var meta=document.querySelector('meta[name="description"]');
+  if(meta) meta.setAttribute("content",T("meta"));
+  applyStatic();
+  renderCats(); renderMats(); renderPickCats(); renderPiecePicker(); renderChips(); renderGrid(); syncFavUI();
+  closeSheet();
+}
+function initI18n(){
+  captureStatic();
+  var sel=document.getElementById("langSel");
+  sel.addEventListener("change",function(){ setLang(sel.value); });
+  var themeBtn=document.getElementById("themeBtn");
+  themeBtn.addEventListener("click",function(){
+    var cur=document.documentElement.getAttribute("data-theme")==="dark"?"dark":"light";
+    document.documentElement.setAttribute("data-theme",cur==="dark"?"light":"dark");
+  });
+}
+renderCats(); renderMats(); renderPickCats(); renderPiecePicker(); renderChips(); renderGrid(); syncFavUI(); initI18n(); initProfile();
 </script>
-</body>
+<script>(function(){fetch('https://abacus.jasoncameron.dev/hit/alroznah-yousufalabri/visits').then(r=>r.json()).then(d=>{document.querySelectorAll('[data-visits],.visits-count,#visits-count').forEach(e=>e.textContent=d.value)}).catch(()=>{})})();</script></body>
 </html>
